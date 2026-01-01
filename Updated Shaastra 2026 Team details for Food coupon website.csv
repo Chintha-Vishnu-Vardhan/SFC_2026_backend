@@ -1,0 +1,827 @@
+name,userID,smail,contact,department,role,Balance
+Eshwar sai,ME22B034,me22b034@smail.iitm.ac.in,9949049990,Finance,Core,0
+Siddhi Govind Singh,AE22B057,ae22b057@smail.iitm.ac.in,9322210622,Finance,Core,0
+Jasta Tej pavan,ME23B171,me23b171@smail.iitm.ac.in,8096000123,Finance,Head,0
+Chintha Vishnu Vardhan,CE23B005,ce23b005@smail.iitm.ac.in,9398979776,Finance,Head,0
+Harshitha Kondi,ME23B176,me23b176@smail.iitm.ac.in,9063932936,Finance,Head,0
+Ritesh S,NA23B028,na23b028@smail.iitm.ac.in,8073877645,Finance,Head,0
+Varnikaa Dumbala,CH23B013,ch23b013@smail.iitm.ac.in,8688017508,Finance,Head,0
+Sanapala Aditya Kiran,CH23B109,ch23b109@smail.iitm.ac.in,7680874861,Finance,Head,0
+Gunasri Kamineni,ED24B053,ed24b053@smail.iitm.ac.in,8688890481,Finance,Coordinator,0
+Harith Baala Anand,EP24B028,ep24b028@smail.iitm.ac.in,9043871035,Finance,Coordinator,0
+M Shivaarchitha Vudutha,DA24B052,da24b052@smail.iitm.ac.in,8555945584,Finance,Coordinator,0
+Johan Ciby,NA24B041,na24b041@smail.iitm.ac.in,9500176674,Finance,Coordinator,0
+Harsh Solanki,NA24B036,na24b036@smail.iitm.ac.in,9152106280,Finance,Coordinator,0
+P.S.S.Amruth,EE24B052,ee24b052@smail.iitm.ac.in,8688839888,Finance,Coordinator,0
+L Ranjani,CH24B090,ch24b090@smail.iitm.ac.in,8838889212,Finance,Coordinator,0
+Kedar Patil,EE24B047,ee24b047@smail.iitm.ac.in,9322667653,Finance,Coordinator,0
+Bavanish,MM24B027,mm24b027@smail.iitm.ac.in,8309710446,Finance,Coordinator,0
+Kashyap Reddy Mopuru,ME24B042,me24b042@smail.iitm.ac.in,7013336454,Finance,Coordinator,0
+Sree Hasini K,DA24B041,da24b041@smail.iitm.ac.in,9959986709,Finance,Coordinator,0
+Vedant Soni,NA24B020,na24b020@smail.iitm.ac.in,8668777494,Finance,Coordinator,0
+Sumit Kumar,BE24B040,be24b040@smail.iitm.ac.in,9991872718,Finance,Coordinator,0
+Dhidhruth Kammineni,ME24B017,me24b017@smail.iitm.ac.in,7601063880,Finance,Coordinator,0
+Prathyusha Ramamoorthi,CH24B086,ch24b086@smail.iitm.ac.in,7200363749,Finance,Coordinator,0
+Pidugu Kalyani,CH24B082,ch24b082@smail.iitm.ac.in,7670991269,Finance,Coordinator,0
+B.KUSHAL,CE25B019,ce25b019@smail.iitm.ac.in,7330972045,Finance,Volunteer,0
+Darsh Mahatma,CH25B030,ch25b030@smail.iitm.ac.in,8828906405,Finance,Volunteer,0
+Monika K P,ME25B074,me25b074@smail.iitm.ac.in,9980034284,Finance,Volunteer,0
+G.loshini,DA25B014,da25b014@smail.iitm.ac.in,7893471188,Finance,Volunteer,0
+Sahana Sureshbabu,CH25B080,ch25b080@smail.iitm.ac.in,9150157204,Finance,Volunteer,0
+Tanmay Gupta,ME25B131,me25b131@smail.iitm.ac.in,9270450425,Finance,Volunteer,0
+K.Sai Raghavendra,NA25B033,na25b033@smail.iitm.ac.in,9381590390,Finance,Volunteer,0
+Y.sreekanth reddy,ED25B063,ed25b063@smail.iitm.ac.in,8179357170,Finance,Volunteer,0
+U.geetha sravya,CE25B111,ce25b111@smail.iitm.ac.in,7386038539,Finance,Volunteer,0
+Kshitij Kulkarni,AM25B116,am25b116@smail.iitm.ac.in,8904676940,Finance,Volunteer,0
+Prajith Saravanan,ME25B093,me25b093@smail.iitm.ac.in,8951619547,Finance,Volunteer,0
+Ankeet Samanta,CY25B037,cy25b037@smail.iitm.ac.in,8250145776,Finance,Volunteer,0
+Ananya Nikam,ED25B007,ed25b007@smail.iitm.ac.in,9480427650,Finance,Volunteer,0
+Lekha Yagnik Patibandla,EE23B053,ee23b053@smail.iitm.ac.in,8885331462,DAM,Core,0
+Kamalish,CE23B078,ce23b078@smail.iitm.ac.in,8778941986,DAM,Core,0
+Aravind,EE23B103,ee23b103@smail.iitm.ac.in,9398687936,DAM,Head,0
+Afroz,CH23B114,ch23b114@smail.iitm.ac.in,8885350965,DAM,Head,0
+Aravind,EE23B104,ee23b103@smail.iitm.ac.in,8372013994,DAM,Head,0
+Mohesh,BE23B035,be23b035@smail.iitm.ac.in,7200823881,DAM,Head,0
+Abhiram,AE23B059,ae23b059@smail.iitm.ac.in,9392831046,DAM,Head,0
+Sandeep,EE23B054,ee23b054@smail.iitm.ac.in,6305851137,DAM,Head,0
+paandu,CS23B012,cs23b012@smail.iitm.ac.in,7842422303,DAM,Head,0
+Namala Jahnavi devi,NA24B056,na24b056@smail.iitm.ac.in,7569999345,DAM,Coordinator,0
+Harshit Gautam,EE24B022,ee24b022@smail.iitm.ac.in,8958942435,DAM,Coordinator,0
+Aswanth M P,CE24B047,ce24b047@smail.iitm.ac.in,7305666321,DAM,Coordinator,0
+T.Pooja,CE24B124,ce24b124@smail.iitm.ac.in,8498993844,DAM,Coordinator,0
+Puneet swami,EE24B137,ee24b137@smail.iitm.ac.in,9422067690,DAM,Coordinator,0
+Shruthi,DA24B022,da24b022@smail.iitm.ac.in,8309637236,DAM,Coordinator,0
+Depan Biswas,ME24B016,me24b016@smail.iitm.ac.in,8777508712,DAM,Coordinator,0
+Riddhi Anantwar,BE24B020,be24b020@smail.iitm.ac.in,8390048957,DAM,Coordinator,0
+Z.Aman,CE24B129,ce24b129@smail.iitm.ac.in,7416847055,DAM,Coordinator,0
+Sipora,BS24B010,bs24b010@smail.iitm.ac.in,9059789317,DAM,Coordinator,0
+Prashanth,ME24B011,me24b011@smail.iitm.ac.in,8465927417,DAM,Coordinator,0
+Preethi,CH24B045,ch24b045@smail.iitm.ac.in,8317547067,DAM,Coordinator,0
+Sadhana,BE24B036,be24b036@smail.iitm.ac.in,6382217100,DAM,Coordinator,0
+Yazhini Kanagasabai,ME24B179,me24b179@smail.iitm.ac.in,8778569752,DAM,Coordinator,0
+Krishna Vamsi,EE24B014,ee24b014@smail.iitm.ac.in,9110355350,DAM,Coordinator,0
+K.Bhavitha Priya,CE24B014,ce24b014@smail.iitm.ac.in,9030622890,DAM,Coordinator,0
+Sai Bhavya Sri Tenkani,EE24B149,ee24b149@smail.iitm.ac.in,7032434440,DAM,Coordinator,0
+K.Bhavitha Priya,CE24B015,ce24b014@smail.iitm.ac.in,5034245990,DAM,Coordinator,0
+Sai Bhavya Sri Tenkani,EE24B150,ee24b149@smail.iitm.ac.in,3036057540,DAM,Coordinator,0
+B Prabhath,EE24B011,ee24b011@smail.iitm.ac.in,8297055999,DAM,Coordinator,0
+Dinesh,EE24B085,ee24b085@smail.iitm.ac.in,6305017540,DAM,Coordinator,0
+Bhukya Veeranna,ED24B043,ed24b043@smail.iitm.ac.in,7013122701,DAM,Coordinator,0
+Muhammed Dilshad MP,CH24B070,ch24b070@smail.iitm.ac.in,8590601278,DAM,Coordinator,0
+Syam pavan kumar Sammeta,ME24B057,me24b057@smail.iitm.ac.in,9063063677,DAM,Coordinator,0
+jogani veda sai,EE24B112,ee24b112@smail.iitm.ac.in,9948914448,DAM,Coordinator,0
+Balaji CJ,ME24B007,me24b007@smail.iitm.ac.in,9894986772,DAM,Coordinator,0
+Gaganram PM,AE24B103,ae24b103@smail.iitm.ac.in,7907913168,DAM,Coordinator,0
+Boda Praveen,EE23B018,ee23b018@smail.iitm.ac.in,9959209782,DAM,Coordinator,0
+Bhukya Srikanth,CE24B130,ce24b130@smail.iitm.ac.in,9063087612,DAM,Coordinator,0
+Akashraja K,MM24B020,mm24b020@smail.iitm.ac.in,9345834060,DAM,Coordinator,0
+Samarth Sneh,CH24B093,ch24b093@smail.iitm.ac.in,9142085361,DAM,Coordinator,0
+Rishav,CE24B102,ce24b102@smail.iitm.ac.in,8789187914,DAM,Coordinator,0
+Jayaditya,MM24B032,mm24b032@smail.iitm.ac.in,7550069087,DAM,Coordinator,0
+Vishnu Priyan,MM24B056,mm24b056@smail.iitm.ac.in,7871325101,DAM,Coordinator,0
+ROHITH NAIK,NA24B054,na24b053@smail.iitm.ac.in,9346859423,DAM,Coordinator,0
+I.Akanksha,ME24B113,me24b113@smail.iitm.ac.in,7396002254,DAM,Volunteer,0
+N.Thushar Reddy,ME25B078,me25b078@smail.iitm.ac.in,7013276075,DAM,Volunteer,0
+Arjun K Ramdorai,PH25B003,ph25b003@smail.iitm.ac.in,8111062086,DAM,Volunteer,0
+Jayakar K,ME25B047,me25b047@smail.iitm.ac.in,9063488534,DAM,Volunteer,0
+K.Ganesh,ME25B054,me25b054@smail.iitm.ac.in,7981925500,DAM,Volunteer,0
+B.Poojitha,CS25B015,cs25b015@smail.iitm.ac.in,7093282219,DAM,Volunteer,0
+Jahnavi Srinivasa,EE25B058,ee25b058@smail.iitm.ac.in,9972100710,DAM,Volunteer,0
+Hermina Ann Sajey,ED25B019,ed25b019@smail.iitm.ac.in,8547392468,DAM,Volunteer,0
+m.santhosh,ME25B076,me25b076@smail.iitm.ac.,8919597509,DAM,Volunteer,0
+Vishal Rajamanickam,ME25B140,me25b140@smail.iitm.ac.in,9344552316,DAM,Volunteer,0
+saumay gupta,BE25B023,be25b023@smail.iitm.ac.in,8085314869,DAM,Volunteer,0
+Mahadev S,NA25B042,na25b042@smail.iitm.ac.in,9074273826,DAM,Volunteer,0
+Seyash K S,ED25B053,ed25b053@smail.iitm.ac.in,9524422377,DAM,Volunteer,0
+Dev Narayan V,NA25B021,na25b021@smail.iitm.ac.in,9995274125,DAM,Volunteer,0
+S Likhith,CE25B102,ce25b102@smail.iitm.ac.in,9440257360,DAM,Volunteer,0
+Joshita Priya A,AE25B023,ae25b023@smail.iitm.ac.in,9840050720,DAM,Volunteer,0
+A.purushotham naik,ME25B013,me25b013@smail.iitm.ac.in,8790667464,DAM,Volunteer,0
+M.Sumanth Dora,DA25B020,da25b020@smail.iitm.ac.in,6301988229,DAM,Volunteer,0
+S.Ashray santo,EE23B078,ee23b078@smail.iitm.ac.in,9885391892,DAM,Volunteer,0
+Niranjan R,ME25B083,me25b083@smail.iitm.ac.in,7907872066,DAM,Volunteer,0
+manikanta baddepuri,ME25B028,me25b028@smail.iitm.ac.in,7995080602,DAM,Volunteer,0
+Athram Vamshi krishna,CH25B018,ch25b018@smail.iitm.ac.in,6303243094,DAM,Volunteer,0
+T Bhanusri,CE25B107,ce25b107@smail.iitm.ac.in,9381076723,DAM,Volunteer,0
+Santhosh Kumar Senthil Kumar,ME25B114,me25b114@smail.iitm.ac.in,6380882863,DAM,Volunteer,0
+Balla Ramcharan,CE25B022,ce25b022@smail.iitm.ac.in,6305569059,DAM,Volunteer,0
+Karra praneeth,ME25B055,me25b055@smail.iitm.ac.in,9908548736,DAM,Volunteer,0
+Jadav Srivardhan,AE25B022,ae25b022@smail.iitm.ac.in,7569296271,DAM,Volunteer,0
+Karnati Chaitra Harshini,CE25B042,ce25b042@smail.iitm.ac.in,6305501275,DAM,Volunteer,0
+Jaimin Malhotra,AE22B022,ae22b022@smail.iitm.ac.in,6352527696,QMS,Core,0
+Komal Harshith Kamireddy,AE22B034,ae22b034@smail.iitm.ac.in,8019680289,QMS,Core,0
+Abhishek Choudhary,PH23B013,ph23b013@smail.iitm.ac.in,7296937473,QMS,Head,0
+Meghana Manne,ME23B239,me23b239@smail.iitm.ac.in,7989827883,QMS,Head,0
+V Spurthi Raveen Roy,ED23B074,ed23b074@smail.iitm.ac.in,6302695075,QMS,Head,0
+Ruben Stalin,ED23B071,ed23b071@smail.iitm.ac.in,1567179433,QMS,Head,0
+Shreya Patki,MD23B024,md23b024@smail.iitm.ac.in,9108029324,QMS,Head,0
+Khushal Ambati,ME23B097,me23b097@smail.iitm.ac.in,6300438123,QMS,Head,0
+Veluri yaswanth,CH23B116,ch23b116@smail.iitm.ac.in,8179934870,QMS,Head,0
+Krishna Vekariya,BE23B032,be23b032@smail.iitm.ac.in,9723961029,QMS,Head,0
+Harish Srinivas,CH23B016,ch23b016@smail.iitm.ac.in,7539984925,QMS,Head,0
+Praveen Kumar S,ED23B038,ed23b038@smail.iitm.ac.in,9108460960,QMS,Head,0
+Sannith,CE23B081,ce23b081@smail.iitm.ac.in,9849383884,QMS,Head,0
+Anjana Sagar,CH22B033,ch22b033@smail.iitm.ac.in,9281048599,Publicity,Core,0
+Charmika,CH22B060,ch22b060@smail.iitm.ac.in,9100397034,Publicity,Core,0
+Bhukya Prathyush Nayak,CH23B011,ch23b011@smail.iitm.ac.in,7569777188,Publicity,Head,0
+Saran Raam S,AE23B029,ae23b029@smail.iitm.ac.in,7904619150,Publicity,Head,0
+Shiny D,MD23B022,md23b022@smail.iitm.ac.in,9342786734,Publicity,Head,0
+B Charulekha,NA23B041,na23b041@smail.iitm.ac.in,9448695898,Publicity,Head,0
+M Neeraja Nowshan,MD23B018,md23b018@smail.iitm.ac.in,9526518440,Publicity,Head,0
+Mukunthan S M,MM23B005,mm23b005@smail.iitm.ac.in,9345453465,Publicity,Head,0
+D V Anantha Padmanabh,ME23B012,me23b012@smail.iitm.ac.in,7510220767,Publicity,Head,0
+Azil Syed E K,CS24B008,cs24b008@smail.iitm.ac.in,9778402195,Publicity,Coordinator,0
+Rakesh Boda,EP24B017,ep24b017@smail.iitm.ac.in,9490405511,Publicity,Coordinator,0
+Karnika Samyktha CU,EE24B114,ee24b114@smail.iitm.ac.in,9345567136,Publicity,Coordinator,0
+Amber Srivastava,CH24B033,ch24b033@smail.iitm.ac.in,9559972981,Publicity,Coordinator,0
+Ritkriti,ED24B058,ed24b058@smail.iitm.ac.in,7330888273,Publicity,Coordinator,0
+Y Veera Vardhan,AE24B055,ae24b055@smail.iitm.ac.in,8317637345,Publicity,Coordinator,0
+V Sanjesh,AE24B051,ae24b051@smail.iitm.ac.in,7483125099,Publicity,Coordinator,0
+G.Rasagna,CE24B009,ce24b009@smail.iitm.ac.in,9381578451,Publicity,Coordinator,0
+Chanda Lasya Nidhi,EE24B012,ee24b012@smail.iitm.ac.in,9494628574,Publicity,Coordinator,0
+Jagadeesh Reddy,EE24B025,ee24b025@smail.iitm.ac.in,8310855802,Publicity,Coordinator,0
+Tejashwini Ajmera,CH24B029,ch24b029@smail.iitm.ac.in,8466866026,Publicity,Coordinator,0
+Lavlin Jaison,ME23B250,me23b250@smail.iitm.ac.in,9787043005,Publicity,Coordinator,0
+Mohit Rathi,CS24B032,cs24b032@smail.iitm.ac.in,9770770772,Publicity,Coordinator,0
+Abishnavi.T,ME24B073,me24b073@smail.iitm.ac.in,9994308511,Publicity,Coordinator,0
+E Sai Shervan,CS24B073,cs24b073@smail.iitm.ac.in,6302032737,Publicity,Coordinator,0
+Naghul Pranav K S,CH24B071,ch24b071@smail.iitm.ac.in,7010722384,Publicity,Coordinator,0
+Ravichandra Bhure,BS24B029,bs24b029@smail.iitm.ac.in,9019050171,Publicity,Coordinator,0
+Zunzare Aman,CE24B129,ce24b129@smail.iitm.ac.in,7416847055,Publicity,Coordinator,0
+Varsithaa Shri R,BS24B038,bs24b038@smail.iitm.ac.in,9443889361,Publicity,Coordinator,0
+Rishik Kodityala,ED24B014,ed24b014@smail.iitm.ac.in,9391229057,Publicity,Coordinator,0
+Aashish,CE24B003,ce24b003@smail.iitm.ac.in,9182013579,Publicity,Coordinator,0
+Prajwal Hakke,CH25B070,ch25b070@smail.iitm.ac.in,8668929919,Publicity,Volunteer,0
+Kishor G,BE25B015,be25b015@smail.iitm.ac.in,8667549746,Publicity,Volunteer,0
+Ananya Rajeev,EE25B010,ee25b010@smail.iitm.ac.in,8197731746,Publicity,Volunteer,0
+Adnan Fayas N K,MM25B003,mm25b003@smail.iitm.ac.in,8523080427,Publicity,Volunteer,0
+Bhavin Harish,ED25B013,ed25b013@smail.iitm.ac.in,8123893607,Publicity,Volunteer,0
+Aravind S,NA25B014,na25b014@smail.iitm.ac.in,9037867098,Publicity,Volunteer,0
+Pranav Bagaldar M,BS25B022,bs25b022@smail.iitm.ac.in,8310341559,Publicity,Volunteer,0
+Sanhith Dev Gandamalla,CE25B092,ce25b092@smail.iitm.ac.in,7794871976,Publicity,Volunteer,0
+Mohamed Ridhan,ED25B032,ed25b032@smail.iitm.ac.in,8921273044,Publicity,Volunteer,0
+T.S.S.Yugavarth,CE25B106,ce25b106@smail.iitm.ac.in,9398143678,Publicity,Volunteer,0
+Pranav Gopi,ED25B044,ed25b044@smail.iitm.ac.in,8951141643,Publicity,Volunteer,0
+Saishree Taluri,EP25B032,ep25b032@smail.iitm.ac.in,9110236842,Publicity,Volunteer,0
+Thodishetty Rishith,CE25B108,ce25b108@smail.iitm.ac.in,7331191153,Publicity,Volunteer,0
+Rohan S,CH25B078,ch25b078@smail.iitm.ac.in,9747780081,Publicity,Volunteer,0
+Sai Sham SR,ME25B109,me25b109@smail.iitm.ac.in,7625014446,Publicity,Volunteer,0
+Ashirwad Mahapatro,NA25B017,na25b017@smail.iitm.ac.in,7989565680,Publicity,Volunteer,0
+Abinav P,ED25B003,ed25b003@smail.iitm.ac.in,7902962504,Publicity,Volunteer,0
+Navneet Raj,ME25B079,me25b079@smail.iitm.ac.in,9599532601,Publicity,Volunteer,0
+Abhilash Reddy Yaramada,CE25B003,ce25b003@smail.iitm.ac.in,9573405848,Publicity,Volunteer,0
+Jayant Kumar Malka,CE25B040,ce25b040@smail.iitm.ac.in,6305279711,Publicity,Volunteer,0
+Mohajith Shivapuran M,MD25B014,md25b014@smail.iitm.ac.in,8248952438,Publicity,Volunteer,0
+Motajigari Koushik,CH25B057,ch25b057@smail.iitm.ac.in,6281315916,Publicity,Volunteer,0
+A.Bindhu Madhavi,CS25B005,cs25b005@smail.iitm.ac.in,9989047473,Publicity,Volunteer,0
+Sai Puneeth Arla,NA25B015,na25b015@smail.iitm.ac.in,9963177279,Publicity,Volunteer,0
+Harshith Chennupati,AE25B021,ae25b021@smail.iitm.ac.in,6364364747,Publicity,Volunteer,0
+M Sharonu,EP25B018,ep25b018@smail.iitm.ac.in,9849023846,Publicity,Volunteer,0
+Udayagiri Geetha Sravya,CE25B111,ce25b111@smail.iitm.ac.in,7386038539,Publicity,Volunteer,0
+Yerra Lakshmi Keerthana,EE25B155,ee25b155@smail.iitm.ac.in,7893659797,Publicity,Volunteer,0
+Pothabattula Naga Lakshmi Durga,CH25B068,ch25b068@smail.iitm.ac.in,8555813197,Publicity,Volunteer,0
+Padala Bala Murali Krishna,CE25B068,ce25b068@smail.iitm.ac.in,9182230336,Publicity,Volunteer,0
+Y.Karthik Reddy,CE25B114,ce25b114@smail.iitm.ac.in,9154252791,Publicity,Volunteer,0
+Paidisetty Kushal,CE25B070,ce25b070@smail.iitm.ac.in,8073390864,Publicity,Volunteer,0
+Patlolla Sai Deepak Reddy,CE25B075,ce25b075@smail.iitm.ac.in,7799565177,Publicity,Volunteer,0
+Gollu Mythreya Siddhartha,NA25B026,na25b026@smail.iitm.ac.in,8639164579,Publicity,Volunteer,0
+Pinninti Karthik,CE25B078,ce25b078@smail.iitm.ac.in,9030596969,Publicity,Volunteer,0
+P Likhith Krishna,CE25B069,ce25b069@smail.iitm.ac.in,7330750502,Publicity,Volunteer,0
+Revanth Ramavath,CE25B085,ce25b085@smail.iitm.ac.in,9441513533,Publicity,Volunteer,0
+Balasani Sindhupriya,CE25B021,ce25b021@smail.iitm.ac.in,9866009914,Publicity,Volunteer,0
+Swastik Mohapatra,EE25B141,ee25b141@smail.iitm.ac.in,9938124633,Publicity,Volunteer,0
+Aswanth A J,MM25B010,mm25b010@smail.iitm.ac.in,8078369080,Publicity,Volunteer,0
+Aditya Kumar,BE25B002,be25b002@smail.iitm.ac.in,9136858353,Publicity,Volunteer,0
+Priya Deepiga,ME25E052,me25e052@smail.iitm.ac.in,9787744050,Publicity,Volunteer,0
+Kavya Taneja,ME25M124,me25m124@smail.iitm.ac.in,8527507455,Publicity,Volunteer,0
+S Sri Harshini,ME24B165,me24b165@smail.iitm.ac.in,9597903479,Publicity,Volunteer,0
+Ketan,CS24B063,cs24b063@smail.iitm.ac.in,9347672727,Publicity,Volunteer,0
+Pratyaydutt Deshpande,MM25B040,mm25b040@smail.iitm.ac.in,7276736104,Publicity,Volunteer,0
+Harshita,CE25B035,ce25b035@smail.iitm.ac.in,6374136167,Publicity,Volunteer,0
+Sanjith Raja,EP25B033,ep25b033@smail.iitm.ac.in,9901456865,Publicity,Volunteer,0
+Yogeshwaran K,BE25B029,be25b029@smail.iitm.ac.in,9894182787,Publicity,Volunteer,0
+Roshan Babu S,EP25B031,ep25b031@smail.iitm.ac.in,9361414797,Publicity,Volunteer,0
+Kinthali Navaneeth,ME22B033,me22b033@smail.iitm.ac.in,8639016088,EnW,Core,0
+Shanmukh raj MSS,CS22B029,cs22b029@smail.iitm.ac.in,7989586751,EnW,Core,0
+Vinya Rajeev,BS22B043,bs22b043@smail.iitm.ac.in,8714799530,EnW,Core,0
+Malineni Datha Rishyanth,CS23B033,cs23b033@smail.iitm.ac.in,7416101205,EnW,Head,0
+Mahendra Reddy,ME23B082,me23b082@smail.iitm.ac.in,7995187648,EnW,Head,0
+Vaidehi Patil,MD23B030,md23b030@smail.iitm.ac.in,7410742755,EnW,Head,0
+Satyam Mundkar,MD23B016,md23b016@smail.iitm.ac.in,7397459887,EnW,Head,0
+A Princy Prathibha Raje,AE23B001,ae23b001@smail.iitm.ac.in,8074689069,EnW,Head,0
+Praneeth tej,ED23B032,ed23b032@smail.iitm.ac.in,9346184194,EnW,Head,0
+Pranavi,ED23B056,ed23b056@smail.iitm.ac.in,8374251196,EnW,Head,0
+Chandrasekhar Naidu Kotti,ME23B039,me23b039@smail.iitm.ac.in,6281522887,EnW,Head,0
+Bysani Dhoni Vivek,CH23B077,ch23b077@smail.iitm.ac.in,6305825177,EnW,Head,0
+Ram,MM23B061,mm23b061@smail.iitm.ac.in,7207622841,EnW,Head,0
+Tarani,ED23B033,ed23b033@smail.iitm.ac.in,7075052649,EnW,Head,0
+Sai Praneeth,EE23B037,ee23b037@smail.iitm.ac.in,8688583341,EnW,Head,0
+Bhavesh S,EE23B017,ee23b017@smail.iitm.ac.in,8870691146,EnW,Head,0
+Ganga Asok,ME23B167,me23b167@smail.iitm.ac.in,7510128120,EnW,Head,0
+Pravallika Addala,CH23B003,ch23b003@smail.iitm.ac.in,9398163307,EnW,Head,0
+Manaswini,CE23B061,ce23b061@smail.iitm.ac.in,9059999050,EnW,Head,0
+Dhisanth,MM23B043,mm23b043@smail.iitm.ac.in,8072433233,EnW,Head,0
+S Sai Niharika,MS24A061,ms24a061@smail.iitm.ac.in,6281612711,EnW,Head,0
+Anand Pandey,MS24A008,ms24a008@smail.iitm.ac.in,7003014263,EnW,Head,0
+ved prakash dhaka,CS23B086,cs23b086@smail.iitm.ac.in,6302516254,EnW,Head,0
+Manchikanti Mohanth,AE24B014,ae24b014@smail.iitm.ac.in,9032722343,EnW,Coordinator,0
+Arudhra B,AE24B029,ae24b029@smail.iitm.ac.in,9150135170,EnW,Coordinator,0
+Sanjay Hariharan,ED24B028,ed24b028@smail.iitm.ac.in,8668153621,EnW,Coordinator,0
+A.vivek kumar,CE24B002,Ce24b002@smail.iitm.ac.in,8497914325,EnW,Coordinator,0
+Yashasri Rayala,CE24B024,ce24b024@smail.iitm.ac.in,9030265379,EnW,Coordinator,0
+Ananya Malela,AE24B101,ae24b101@smail.iitm.ac.in,7013436378,EnW,Coordinator,0
+Sanapala Kavita,CE24B106,ce24b106@smail.iitm.ac.in,8074641488,EnW,Coordinator,0
+Akhil Guthula,ME24B021,me24b021@smail.iitm.ac.in,7416684168,EnW,Coordinator,0
+Neela lohith,ED24B073,ed24b073@smail.iitm.ac.in,8142473345,EnW,Coordinator,0
+D vishesh varma,MD24B023,md24b023@smail.iitm.ac.in,7396986927,EnW,Coordinator,0
+K.Sai Pravallika,AE24B011,ae24b0011@smail.iitm.ac.in,7569491894,EnW,Coordinator,0
+sevitha yarramasu,BS24B040,bs24b040@smail.iitm.ac.in,9032202290,EnW,Coordinator,0
+Samhita Muthukumar,BE24B012,be24b012@smail.iitm.ac.in,9500197155,EnW,Coordinator,0
+Adrija Biswas,MD24B021,md24b021@smail.iitm.ac.in,9907036001,EnW,Coordinator,0
+Polisetti Jathin Rishikeswar,MD24B030,md24b030@smail.iitm.ac.in,8247732583,EnW,Coordinator,0
+Anika Serah D,BS24B005,bs24b005@smail.iitm.ac.in,8667580494,EnW,Coordinator,0
+Kripa Mariam Roy,MD24B032,md24b032@smail.iitm.ac.in,8281612595,EnW,Coordinator,0
+Mudavath Praveen Kumar,BS24B002,bs24b002@smail.iitm.ac.in,7013439161,EnW,Coordinator,0
+Anoop Malraj,CE24B043,ce24b043@smail.iitm.ac.in,6300845788,EnW,Coordinator,0
+Mithilesh Rathod,DA24B048,da24b048@smail.iitm.ac.in,9392288643,EnW,Coordinator,0
+Phani Kumar,ME24B013,me24b013@smail.iitm.ac.in,6300816564,EnW,Coordinator,0
+Vemuri Navadeep,CH24B024,ch24b024@smail.iitm.ac.in,8008243951,EnW,Coordinator,0
+Rakesh Balla,ME24B008,me24b008@smail.iitm.ac.in,6369154165,EnW,Coordinator,0
+Jaiwanth Karthi M K,ED24B051,ed24b051@smail.iitm.ac.in,9361970382,EnW,Coordinator,0
+Pranesh Chatty,CH24B003,ch24b003@smail.iitm.ac.in,9959814716,EnW,Coordinator,0
+Gayathri Avvaru,CE24B006,ce24b006@smail.iitm.ac.in,7993963417,EnW,Coordinator,0
+Venkat pranav D,ME24B015,me24b015@smail.iitm.ac.in,8555049620,EnW,Coordinator,0
+Abinaya R,CH24B001,ch24b001@smail.iitm.ac.in,6381133076,EnW,Coordinator,0
+Manideep Kumar,EE24B060,ee24b060@smail.iitm.ac.in,7670987487,EnW,Coordinator,0
+Sabarish Gokul,EE24B058,ee24b058@smail.iitm.ac.in,6379124296,EnW,Coordinator,0
+Akshara G,EE24B003,ee24b003@smail.iitm.ac.in,7904577349,EnW,Coordinator,0
+MALGA VINAY KUMAR,EE23B041,ee23b041@smail.iitm.ac.in,6304688559,EnW,Coordinator,0
+M Pavan Naveen,EE24B048,ee24b048@smail.iitm.ac.in,9840447698,EnW,Coordinator,0
+Sriram Venkata Krishna,EE24B067,ee24b067@smail.iitm.ac.in,7989575845,EnW,Coordinator,0
+Arvindhan Chandran Premnath,EE24B005,ee24b005@smail.iitm.ac.in,8778553523,EnW,Coordinator,0
+Nithin G,EE24B046,ee24b046@smail.iitm.ac.in,8778269690,EnW,Coordinator,0
+Kingarapu Yashwanth,EE23B136,ee23b136@smail.iitm.ac.in,7396339299,EnW,Coordinator,0
+Tejaswini Anbazhagan,EE24B072,ee24b072@smail.iitm.ac.in,8792238936,EnW,Coordinator,0
+Neela Prathik Kumar,EE24B045,ee24b045@smail.iitm.ac.in,9121353712,EnW,Coordinator,0
+Akshaya shivani S,ED24B003,ed24b003@smail.iitm.ac.in,9994507258,EnW,Coordinator,0
+Gnanesh kumar,ED24B056,ed24b056@smail.iitm.ac.in,9705549064,EnW,Coordinator,0
+ChiruThejaswi,DA24B036,da24b036@smail.iitm.ac.in,9618979921,EnW,Coordinator,0
+M. Pradeepthi,CE24B018,ce24b018@smail.iitm.ac.in,7416235758,EnW,Coordinator,0
+S V Tamilselvan,CH24B104,ch24b104@smail.iitm.ac.in,9361100169,EnW,Coordinator,0
+M.Sateesh Chandra,EE24B040,ee24b040@smail.iitm.ac.in,8555848019,EnW,Coordinator,0
+K.Bhuvanesh Reddy,EE24B030,ee24b030@smail.iitm.ac.in,8121638156,EnW,Coordinator,0
+A.Siri,ED24B005,ed24b005@smail.iitm.ac.in,9392297771,EnW,Coordinator,0
+B.Medha Sri,ED24B042,ed24b042@smail.iitm.ac.in,9154861790,EnW,Coordinator,0
+Anvesh Subham Pradhan,CS24B067,cs24b067@smail.iitm.ac.in,7751080111,EnW,Coordinator,0
+Akash Kumar,CS24B002,cs24b002@smail.iitm.ac.in,8123658404,EnW,Coordinator,0
+Gowtham S,EE24B017,ee24b017@smail.iitm.ac.in,9789801967,EnW,Coordinator,0
+K. Sasidhar,CS24B025,cs24b025@smail.iitm.ac.in,9000184033,EnW,Coordinator,0
+Srikar J V,DA24B006,da24b026@smail.iitm.ac.in,9490026899,EnW,Coordinator,0
+V Sathvik Reddy,EE24B075,ee24b075@smail.iitm.ac.in,7569853003,EnW,Coordinator,0
+Asher Muhammed,EE24B006,ee24b006@smail.iitm.ac.in,9995083134,EnW,Coordinator,0
+Shreyas Karthikeyan,EE24B065,ee24b065@smail.iitm.ac.in,9600034063,EnW,Coordinator,0
+Medikonduri Aaryan Sriram,CS24B030,cs24b030@smail.iitm.ac.in,8247512426,EnW,Coordinator,0
+Matul patel,CS24B029,cs24b029@smail.iitm.ac.in,6353088067,EnW,Coordinator,0
+Pranavanand Saji,CS24B081,cs24b081@smail.iitm.ac.in,7907390761,EnW,Coordinator,0
+Rohit K S,ME24B147,me24b147@smail.iitm.ac.in,9962637216,EnW,Coordinator,0
+Navin Kumar M,CS24B036,cs24b036@smail.iitm.ac.in,9444262162,EnW,Coordinator,0
+Peddu Yeseswa Venkata Sai Teja,CS24B040,cs24b040@smail.iitm.ac.in,8497975444,EnW,Coordinator,0
+Sujal Jayant Kumar,DA24B026,da24b026@smail.iitm.ac.in,9930386223,EnW,Coordinator,0
+T. Vasumithra,CE24B030,ce24b030@smail.iitm.ac.in,8977529774,EnW,Coordinator,0
+Sree Lakshmi MS,CE24B120,ce24b120@smail.iitm.ac.in,6282642135,EnW,Coordinator,0
+Satyam Fasale,MS24A095,ms24a095@smail.iitm.ac.in,7020392410,EnW,Coordinator,0
+Rajvardhan Waghmare,CE24B127,ce24b127@smail.iitm.ac.in,9699383927,EnW,Coordinator,0
+Viswaneha,CH24B114,ch24b114@smail.iitm.ac.in,9150967215,EnW,Coordinator,0
+Mohammed Ikram C C,CE24B086,ce24b086@smail.iitm.ac.in,9745309909,EnW,Coordinator,0
+Shafna yasmin,NA24B068,na24b068@smail.iitm.ac.in,7356819471,EnW,Coordinator,0
+Lakshana Sri L,CE24B017,ce24b017@smail.iitm.ac.in,9150649549,EnW,Coordinator,0
+D.Vamsi,CE24B061,ce24b061@smail.iitm.ac.in,8520943032,EnW,Coordinator,0
+Gokul K P,NA24B034,na24b034@smail.iitm.ac.in,8281656805,EnW,Coordinator,0
+B. ABHI,CE24B053,ce24b053@smail.iitm.ac.in,8008568204,EnW,Coordinator,0
+Mahmood Sinan P A,ED24B061,ed24b061@smail.iitm.ac.in,7012902086,EnW,Coordinator,0
+shashank,CH24B021,ch24b021@smail.iitm.ac.in,9494522533,EnW,Coordinator,0
+Nizamuddin,CE24B094,ce24b094@smail.iitm.ac.in,7034943826,EnW,Coordinator,0
+Y Sai Ram,CE24B104,ce24b104@smail.iitm.ac.in,6300123013,EnW,Coordinator,0
+P Esai Selvan,NA24B009,na24b009@smail.iitm.ac.in,9384368666,EnW,Coordinator,0
+Sravya,EE24B110,ee24b110@smail.iitm.ac.in,9490831431,EnW,Coordinator,0
+Amrutha,EE24B155,ee24b155@smail.iitm.ac.in,8328156223,EnW,Coordinator,0
+Sreya Devaraj,ED24B067,ed24b067@smail.iitm.ac.in,9778387437,EnW,Coordinator,0
+Dimpu Saravani,CE24B051,ce24b051@smail.iitm.ac.in,9347767909,EnW,Coordinator,0
+Tanusri,CE23B049,ce23b049@smail.iitm.ac.in,8309843520,EnW,Coordinator,0
+Ede Keerthana,NA24B008,na24b008@smail.iitm.ac.in,8688207062,EnW,Coordinator,0
+Manoj Kumar Makani,ME24B039,me24b039@smail.iitm.ac.in,9949934944,EnW,Coordinator,0
+Nadipalli Madhav Koushik,AE25B033,ae25b033@smail.iitm.ac.in,6302231112,EnW,Volunteer,0
+sai sathwik,ED25B017,ed25b017@smail.iitm.ac.in,9182258805,EnW,Volunteer,0
+PEDDEETI NIRMAL TEJA,AE25B037,ae25b037@smail.iitm.ac.in,9859955111,EnW,Volunteer,0
+Deekshitha R,EE25B040,ee25b040@smail.iitm.ac.in,9972312794,EnW,Volunteer,0
+R.Vasanth,ME25B137,me25b137@smail.iitm.ac.in,7200266881,EnW,Volunteer,0
+Kshithij Jain,CH25B052,ch25b052@smail.iitm.ac.in,7569079264,EnW,Volunteer,0
+Sindhu Beeram,AE25B011,ae25b011@smail.iitm.ac.in,8179469639,EnW,Volunteer,0
+Vydeesh,ME25B144,me25b144@smail.iitm.ac.in,9940036419,EnW,Volunteer,0
+Deepika S,AE25B014,ae25b014@smail.iitm.ac.in,8549926289,EnW,Volunteer,0
+Badrinath Y,ED25B066,ed25b066@smail.iitm.ac.in,8122627344,EnW,Volunteer,0
+M.chandra Harshith,ED25B030,ed25b030@smail.iitm.ac.in,9391249577,EnW,Volunteer,0
+Pettlu Nikhil,AE25B039,ae25b039@smail.iitm.ac.in,7013262527,EnW,Volunteer,0
+Kankipati Tejus Anand Paul,ME25B053,me25b053@smail.iitm.ac.in,6302795323,EnW,Volunteer,0
+Surya Ramanathan M,ME25B127,me25b127@smail.iitm.ac.in,9626988745,EnW,Volunteer,0
+Hardik Cheran,EE25B051,ee25b051@smail.iitm.ac.in,7550219755,EnW,Volunteer,0
+Suhas n,ME25B125,me25b125@smail.iitm.ac.in,7338568405,EnW,Volunteer,0
+K Praveen,CS25B037,cs25b037@smail.iitm.ac.in,9121286957,EnW,Volunteer,0
+Aditya Bhutada,CH25B024,ch25b024@smail.iitm.ac.in,9404851066,EnW,Volunteer,0
+Tejasv Singh,MS25A071,ms25a071@smail.iitm.ac.in,8130595547,EnW,Volunteer,0
+Dayaswaroop.L,ME25B034,me25b034@smail.iitm.ac.in,7358074847,EnW,Volunteer,0
+Era Stuti Sharma,MS24A021,ms24a021@smail.iitm.ac.in,99027614140,EnW,Volunteer,0
+Hariharasudhan J,MS25A030,ms25a030@smail.iit.ac.in,8152044100,EnW,Volunteer,0
+M Sai Charan,CE25B058,ce25b058@smail.iitm.ac.in,9652667386,EnW,Volunteer,0
+sanket Sajjanar,CE25B093,ce25b093@smail.iitm.ac.in,6362809604,EnW,Volunteer,0
+Sarwajit Venkat S,ED25B051,ed25b051@smail.iitm.ac.in,9677059750,EnW,Volunteer,0
+srushti shinde,CH25B086,ch25b086@smail.iitm.ac.in,9370921154,EnW,Volunteer,0
+Pragathish Muthukumar G,ME25B092,me25b092@smail.iitm.ac.in,8610125798,EnW,Volunteer,0
+Mitraa Srinivasan,BE25B019,be25b019@smail.iitm.ac.in,9043565950,EnW,Volunteer,0
+Swapnil Swain,MD25B029,md25b029@smail.iitm.ac.in,9108289461,EnW,Volunteer,0
+Devaprabha B,MD25B008,md25b008@smail.iitm.ac.in,6282786030,EnW,Volunteer,0
+SARVAJIT MURALI,MD25B020,md25b020@smail.iitm.ac.in,7200176144,EnW,Volunteer,0
+Sushree Subhakankhi,CY25B036,cy25b036@smail.iitm.ac.in,7008417829,EnW,Volunteer,0
+Mudadla Rishika,MD25B016,md25b016@smail.iitm.ac.in,8331886565,EnW,Volunteer,0
+Dhathrendra Vishwakarma,BS25B014,bs25b014@smail.iitm.ac.in,9381580074,EnW,Volunteer,0
+Bala Nithin.M.S,AE25B009,ae25b009@smail.iitm.ac.in,8807731507,EnW,Volunteer,0
+K.R.SANJAY NAIDU,AM25B115,am25b115@smail.iitm.ac.in,7093970695,EnW,Volunteer,0
+Shreelekha Saha,MD25B023,md25b023@smail.iitm.ac.in,8787327970,EnW,Volunteer,0
+V.Manoj,AM25B139,am25b139@smail.iitm.ac.in,7013571517,EnW,Volunteer,0
+Ommi Bhagyasri,BT25M016,bs25m016@smail.iitm.ac.in,8790919956,EnW,Volunteer,0
+Siddhant Dadhich,BE25B026,be25b026@smail.iitm.ac.in,8669141138,EnW,Volunteer,0
+Vidisha chauhan,MD25B033,md25b033@smail.iitm.ac.in,9289421693,EnW,Volunteer,0
+Shriya Badanhatti,EE25B129,ee25b129@smail.iitm.ac.in,90004544437,EnW,Volunteer,0
+Suhas,CE25B104,ce25b104@smail.iitm.ac.in,9113872698,EnW,Volunteer,0
+Aarav Prakash,CH25B002,ch25b002@smail.iitm.ac.in,8151842542,EnW,Volunteer,0
+Aysha diya TP,EE25B022,ee25b022@smail.iitm.ac.in,9746635224,EnW,Volunteer,0
+B. Nithin,DA25B006,da25b006@smail.iitm.ac.in,9676682575,EnW,Volunteer,0
+Divyanshu Gedam,EE25B046,ee25b046@smail.iitm.ac.in,9550203007,EnW,Volunteer,0
+Sanjana Vani V,EE25B118,ee25b118@smail.iitm.ac.in,8925113322,EnW,Volunteer,0
+Akshitha Arul,EE25B009,ee25b009@smail.iitm.ac.in,9994048495,EnW,Volunteer,0
+K Rudra,DA25B039,da25b039@smail.iitm.ac.in,8428773366,EnW,Volunteer,0
+Siddharth R,ME25B122,me25b122@smail.iitm.ac.in,9384849418,EnW,Volunteer,0
+VISSHNU D,ME25B142,me25b142@smail.iitm.ac.in,9384068023,EnW,Volunteer,0
+Pranav Tej K,CS25B036,cs25b036@smail.iitm.ac.in,7207579515,EnW,Volunteer,0
+Sasanka Mouli,DA25B013,da25b013@smail.iitm.ac.in,9010200600,EnW,Volunteer,0
+Ruthvik Mani Sai,CS25B054,cs25b054@smail.iitm.ac.in,7386910584,EnW,Volunteer,0
+Sakshi Sagun,DA25B041,da25b041@smail.iitm.ac.in,7979055897,EnW,Volunteer,0
+Niranjan Warrier M R,AE25B035,ae25b035@smail.iitm.ac.in,9074650697,EnW,Volunteer,0
+Mahir Ali T,DA25B021,da25b021@smail.iitm.ac.in,8138970956,EnW,Volunteer,0
+KOTTURU HARI KRISHNA,NA25B037,na25b037@smail.iitm.ac.in,7981533552,EnW,Volunteer,0
+J.Olive Jerusha,EP25B024,ep25b024@smail.iitm.ac.in,7604870930,EnW,Volunteer,0
+K Sai Nikitha,CE25B048,ce25b048@smail.iitm.ac.in,9014626313,EnW,Volunteer,0
+Sankeerth Krishna P,NA25B067,na25b067@smail.iitm.ac.in,9496309714,EnW,Volunteer,0
+Anandhu O,CH25B012,ch25b012@smail.iitm.ac.in,9544006199,EnW,Volunteer,0
+Sauda Iqbal,CE25B095,ce25b095@smail.iitm.ac.in,6238416632,EnW,Volunteer,0
+Shruti Tiwari,CH25B090,ch25b090@smail.iitm.ac.in,9329992966,EnW,Volunteer,0
+LIYAN ABDULLA,NA25B038,na25b038@smail.iitm.ac.in,6235272477,EnW,Volunteer,0
+Rithika S T,NA25B062,na25b062@smail.iitm.ac.in,9047766740,EnW,Volunteer,0
+Gooty Venkata Raja Nanda Kishor,ME25B042,me25b042@smail.iitm.ac.in,6303045551,EnW,Volunteer,0
+Anoop Haridoss,NA25B010,na25b010@smail.iitm.ac.in,8525990122,EnW,Volunteer,0
+Gnanisha,CH25B051,ch25b051@smail.iitm.ac.in,6281065212,EnW,Volunteer,0
+Shreyasi,ME25B119,me25b133@smail.iitm.ac.in,9731377024,EnW,Volunteer,0
+Vanam Ramcharan,CH25B103,ch25b103@smail.iitm.ac.in,8523081808,EnW,Volunteer,0
+Mahith sai,ME25B073,me25b073@smail.iitm.ac.in,9000398676,EnW,Volunteer,0
+Aditya K,CH25B004,ch25b004@smail.iitm.ac.in,9900554042,EnW,Volunteer,0
+Abhirath Narla,ED25B002,ed25b002@smail.iitm.ac.in,8143699214,EnW,Volunteer,0
+Vasamsetti Meghana,ME25B136,me25b136@smail.iitm.ac.in,6301523212,EnW,Volunteer,0
+M Gaurav Aditya,ME25B069,me25b069@smail.iitm.ac.in,7013162257,EnW,Volunteer,0
+Ch.Sai Harsha Vardhan,ME25B032,me25b023@smail.iitm.ac.in,9346559346,EnW,Volunteer,0
+JALAPARTHI MANAS RAM PRANAV,CH25B043,ch25b043@smail.iitm.ac.in,9505152545,EnW,Volunteer,0
+Roshini,AM25B040,am25b040@smail.iitm.ac.in,7013105774,EnW,Volunteer,0
+G Anudeep Sharma,AM25B004,am25b004@smail.iitm.ac.in,8639103408,EnW,Volunteer,0
+Chittharanjan S,EE25B037,ee25b037@smail.iitm.ac.in,9080545946,EnW,Volunteer,0
+Duggi Chaitanya Satya Sai,EE25B048,ee25b048@smail.iitm.ac.in,9966380081,EnW,Volunteer,0
+Karthikeya,AM25B113,am25b113@smail.iitm.ac.in,9912338486,EnW,Volunteer,0
+LASHETTY ANAND KISHORE,EE25B077,ee25b077@smail.iitm.ac.in,7842651463,EnW,Volunteer,0
+Muvahhid Muneer,ME25B077,me25b077@smail.iitm.ac.in,8089583754,EnW,Volunteer,0
+Sravini KG,EE25B134,ee25b134@smail.iitm.ac.in,8056668842,EnW,Volunteer,0
+Udit Jaiswal,EE25B148,ee25b148@smail.iitm.ac.in,9900156600,EnW,Volunteer,0
+Vikram Raja Budumuru,EE25B033,ee25b033@smail.iitm.ac.in,9441608686,EnW,Volunteer,0
+Sumaiya Fatima MB,EE25B138,ee25b138@smail.iitm.ac.in,6379449409,EnW,Volunteer,0
+Dharanidharan Kannan,EE25B044,ee25b044@smail.iitm.ac.in,9344725864,EnW,Volunteer,0
+Mohammad Rafee N,EE25B083,ee25b083@smail.iitm.ac.in,9003101307,EnW,Volunteer,0
+Gugulothu Charan,ME24B020,me24b020@smail.iitm.ac.in,6379267911,EnW,Volunteer,0
+Banothu Abhilash,ME24B010,me24b010@smail.iitm.ac.in,9392785912,EnW,Volunteer,0
+Ashhwin,ED25B011,ed25b011@smail.iitm.ac.in,8148453162,EnW,Volunteer,0
+Chaitanya Raja Peram,ME25M131,me25m131@smail.iitm.ac.in,8074861501,EnW,Volunteer,0
+S.HANSINI,ME25B044,me25b044@smail.iitm.ac.in,6374364711,EnW,Volunteer,0
+Mohammed Nihajal M,MD25B036,md25b036@smail.iitm.ac.in,8089399395,EnW,Volunteer,0
+M Jetha Harshini,EE24B124,ee24b124@smail.iitm.ac.in,9014072861,EnW,Volunteer,0
+Sharmikaa S,MM25B044,mm25b044@smail.iitm.ac.in,9342021677,EnW,Volunteer,0
+Nishant Patil,CH25B063,ch25b063@smail.iitm.ac.in,8591539682,EnW,Volunteer,0
+Manthri Sidharth Pranav,ME25B071,me25b071@smail.iitm.ac.in,7093593753,EnW,Volunteer,0
+kattipaga pinki sri,CE25B043,ce25b043@smail.iitm.ac.in,9063371116,EnW,Volunteer,0
+kandari Rajkumar,ME25M122,me25m122@smail.iitm.ac.in,8185978403,EnW,Volunteer,0
+Kushal Vurukonda,DA25B019,da25b019@smail.iitm.ac.in,9701407968,EnW,Volunteer,0
+Vaddi Deva Kaushik,ED25B059,ed25b059@smail.iitm.ac.in,7013323091,EnW,Volunteer,0
+Yogeshwaran S,MM25B053,mm25b053@smail.iitm.ac.in,9092444245,EnW,Volunteer,0
+Pratyaydutt Deshpande,MM25B040,mm25b040@smail.iitm.ac.in,7276736104,EnW,Volunteer,0
+T.Vivek Teja,CE25B109,ce25b109@smail.iitm.ac.in,8106732067,EnW,Volunteer,0
+jaya surya D,MM25B016,mm25b016@smail.iitm.ac.in,9154763500,EnW,Volunteer,0
+Keshav Chouhan,CE25B044,ce25b044@smail.iitm.ac.in,7389577965,EnW,Volunteer,0
+Mith R Jain,CS22B097,cs22b097@smail.iitm.ac.in,8667674354,Evolve,Core,0
+Thiru Kathir,CH22B113,ch22b113@smail.iitm.ac.in,9444366560,Evolve,Core,0
+Shruthi Arvind,MM23B063,mm23b063@smail.iitm.ac.in,9449425549,Evolve,Head,0
+Dharani Shri Sakthivel,EE23B024,ee23b024@smail.iitm.ac.in,9597722204,Evolve,Head,0
+Sudiksha Suresh,EP23B022,ep23b022@smail.iitm.ac.in,7483280566,Evolve,Head,0
+Hathim Hamza Ahamed,CE23B069,ce23b069@smail.iitm.ac.in,9946100825,Evolve,Head,0
+Nivedha K,EP23B029,ep23b029@smail.iitm.ac.in,9363529760,Evolve,Head,0
+Laya Lakshminarayanan,EP23B050,ep23b050@smail.iitm.ac.in,9113818805,Evolve,Head,0
+Ramya,ED24B023,ed24b023@smail.iitm.ac.in,8310916441,Evolve,Coordinator,0
+Arshidha,ME24B089,me24b089@smail.iitm.ac.in,9566508456,Evolve,Coordinator,0
+Abhay,EE24B001,ee24b001@smail.iitm.ac.in,9686107130,Evolve,Coordinator,0
+Akshat,CH24B030,ch24b030@smail.iitm.ac.in,9987424107,Evolve,Coordinator,0
+Varshini,ME24B133,me24b133@smail.iitm.ac.in,9008506825,Evolve,Coordinator,0
+Dhairya,CE24B057,ce24b057@smail.iitm.ac.in,9967795619,Evolve,Coordinator,0
+Shreyas,CH24B098,ch24b098@smail.iitm.ac.in,9958179198,Evolve,Coordinator,0
+Sahithi,DA24B024,da24b024@smail.iitm.ac.in,9949826360,Evolve,Coordinator,0
+Kirthi,ED24B013,ed24b013@smail.iitm.ac.in,9980945325,Evolve,Coordinator,0
+Ragu,CH24B020,ch24b020@smail.iitm.ac.in,9940091513,Evolve,Coordinator,0
+Nagul,MM24B009,mm24b009@smail.iitm.ac.in,9994735122,Evolve,Coordinator,0
+Shivathmikasri,CE24B029,ce24b029@smail.com,9380186010,Evolve,Coordinator,0
+Sanjana,BE24B038,be24b038@smail.iitm.ac.in,7075562209,Evolve,Coordinator,0
+Magizhan,ED24B060,ed24b060@smail.iitm.ac.in,9894217603,Evolve,Coordinator,0
+Kavya,MD24B024,md24b024@smail.iitm.ac.in,7861023640,Evolve,Coordinator,0
+Mia,BE24B031,be24b031@smail.iitm.ac.in,7042248987,Evolve,Coordinator,0
+Samvedh,BE24B037,be24b037@smail.iitm.ac.in,9632828675,Evolve,Coordinator,0
+Smayan,MM24B052,mm24b052@smail.iitm.ac.in,8483993700,Evolve,Coordinator,0
+Dani Firas,EE25B038,ee25b038@smail.iitm.ac.in,6238708076,Evolve,Volunteer,0
+Idris Musanna Urvath,CE25B038,ce25b038@smail.iitm.ac.in,6282048037,Evolve,Volunteer,0
+S Rajeev Yuvan,MM25B041,mm25b041@smail.iitm.ac.in,6364181787,Evolve,Volunteer,0
+PRANAV R,ED25B045,ed25b045@smail.iitm.ac.in,7358595345,Evolve,Volunteer,0
+Nikilesh Gudalur Krishnaram,ED25B036,ed25b036@smail.iitm.ac.in,7395976593,Evolve,Volunteer,0
+Aviral Rae,CH25B020,ch25b020@smail.iitm.ac.in,7607210885,Evolve,Volunteer,0
+Roy Saldanha,AM25B130,am25b130@smail.iitm.ac.in,7624894746,Evolve,Volunteer,0
+Akhilen Ramesh,NA25B005,na25b005@smail.iitm.ac.in,7795001306,Evolve,Volunteer,0
+Ridhi Singh,ED25B048,ed25b048@smail.iitm.ac.in,7892452302,Evolve,Volunteer,0
+Aniruddha D G,NA25B008,na25b008@smail.iitm.ac.in,7996299399,Evolve,Volunteer,0
+Pratham Alpesh Prajapati,AM25B027,am25b027@smail.iitm.ac.in,8073006697,Evolve,Volunteer,0
+Sudhanva Saligram Dinesh,ED25B055,ed25b055 @smail.iitm.ac.in,8073553815,Evolve,Volunteer,0
+Anirudh Pai,EE25B011,ee25b011@smail.iitm.ac.in,8073914299,Evolve,Volunteer,0
+Tisha Taneja,AM25B039,am25b039@smail.iitm.ac.in,8095989715,Evolve,Volunteer,0
+G Aditi,BE25B001,be25b001@smail.iitm.ac.in,8148210423,Evolve,Volunteer,0
+Shreyas Sangarshan S,CS25B082,cs25b082@smail.iitm.ac.in,8148480908,Evolve,Volunteer,0
+Aaryan Chandrakant Sonawane,EE25B132,ee25b132 @smail.iitm.ac.in,8237442562,Evolve,Volunteer,0
+Rajakarthikeyan R,AM25B127,am25b127 @smail.iitm.ac.in,8431942480,Evolve,Volunteer,0
+Kevin Joby,CH25B048,ch25b048@smail.iitm.ac.in,8590896859,Evolve,Volunteer,0
+Pranav TR,ED25B046,ed25b046@smail.iitm.ac.in,8660874077,Evolve,Volunteer,0
+Advait Kotnis,BE25B003,be25b003 @smail.iitm.ac.in,8767633753,Evolve,Volunteer,0
+Yashvi,NA25B077,na25b077@smail.iitm.ac.in,8779680327,Evolve,Volunteer,0
+Hritvi Udaya Poojary,NA25B032,na25b032@smail.iitm.ac.in,8928864577,Evolve,Volunteer,0
+Anukruti K,CY25B002,cy25b002@smail.iitm.ac.in,8951714001,Evolve,Volunteer,0
+KALVA SAI SHOURYA,CH25B044,ch25b044@smail.iitm.ac.in,9000269258,Evolve,Volunteer,0
+Kshitij S Deepak,ED25B025,ed25b025 @smail.iitm.ac.in,9019056537,Evolve,Volunteer,0
+Anishvaa,EE25B135,ee25b135@smail.iitm.ac.in,9043420504,Evolve,Volunteer,0
+Omkar Sandeep Thorat,ED25B037,ed25b037@smail.iitm.ac.in,9075758764,Evolve,Volunteer,0
+Rohith J Akkara,CE25B090,ce25b090@smail.iitm.ac.in,9207786288,Evolve,Volunteer,0
+Kritisha Babu,MM25B028,mm25b028@smail.iitm.ac.in,9321486794,Evolve,Volunteer,0
+Naishaa Goyal,CS25B055,cs25b055@smail.iitm.ac.in,9324807367,Evolve,Volunteer,0
+Kriday Bachhuka,MM25B027,mm25b027@smail.iitm.ac.in,9356463369,Evolve,Volunteer,0
+Mukunthan K U,AM25B123,am25b123@smail.iitm.ac.in,9380180076,Evolve,Volunteer,0
+Abhinav Atmanand,ED25B001,ed25b001@smail.iitm.ac.in,9482456500,Evolve,Volunteer,0
+Om C. Lasnapure,CH25B066,ch25b066@smail.iitm.ac.in,9767004441,Evolve,Volunteer,0
+Mehida Bino,CH25B056,ch25b056 @smail.iitm.ac.in,9778202026,Evolve,Volunteer,0
+Madhura Gurav,ED25B027,ed25b027@smail.iitm.ac.in,9834947628,Evolve,Volunteer,0
+T TULYA,BS25B028,bs25b028 @smail.iitm.ac.in,9840716349,Evolve,Volunteer,0
+Harish Vijayaraghavan,CH25B039,ch25b039@smail.iitm.ac.in,9884832828,Evolve,Volunteer,0
+Akshay K C,ED25B006,ed25b006@smail.iitm.ac.in,9886762105,Evolve,Volunteer,0
+Aashi Jaiswal,NA25B001,na25b001@smail.iitm.ac.in,9892650711,Evolve,Volunteer,0
+Nidarshana S,EP25B020,ep25b020@smail.iitm.ac.in,9994422412,Evolve,Volunteer,0
+Gopika Narayanan,AE25B018,ae25b018 @smail.iitm.ac.in,9940865376,Evolve,Volunteer,0
+Akshat Porwal,NA22B025,na22b025@smail.iitm.ac.in,6265882808,Envisage,Core,0
+Suriyaa Prasath R,CH23B046,ch23b046@smail.iitm.ac.in,7010125686,Envisage,Head,0
+Rahul S,CH23B042,ch23b042@smail.iitm.ac.in,9353646500,Envisage,Head,0
+Ishaan Seth,EE23B110,ee23b110@smail.iitm.ac.in,8976610764,Envisage,Head,0
+Aditya Chaubey,CH23B004,ch23b004@smail.iitm.ac.in,8307421366,Envisage,Head,0
+Ajoy Mathew,CS23B101,cs23b101@smail.iitm.ac.in,7510710521,Envisage,Head,0
+Avi Shah,EE24B091,ee24b091@smail.iitm.ac.in,9380244399,Envisage,Head,0
+Shaurya Gupta,AE24B023,ae24b023@smail.iitm.ac.in,8999407415,Envisage,Coordinator,0
+Pariksha H Prasad,EP24B014,ep24b014@smail.iitm.ac.in,6360630828,Envisage,Coordinator,0
+Jayvardhan More,ME24B025,me24b025@smail.iitm.ac.in,8788300531,Envisage,Coordinator,0
+Sarfraz Ahmed,ME24B155,me24b155@smail.iitm.ac.in,7892317109,Envisage,Coordinator,0
+P.Sri krishna,CS24B041,cs24b041@smail.iitm.ac.in,9542956777,Envisage,Coordinator,0
+Sriram,EP24B039,ep24b039@smail.iitm.ac.in,8897518181,Envisage,Coordinator,0
+Diya Jiju,CH24B056,ch24b056@smail.iitm.ac.in,9526205170,Envisage,Coordinator,0
+Nikunj Jethawa,ED24B052,ed24b052@smail.iitm.ac.in,9422314560,Envisage,Coordinator,0
+Prathamesh Dharmaraja,NA24B063,na24b063@smail.iitm.ac.in,9819496961,Envisage,Coordinator,0
+Adya Katkar,EE24B083,ee24b083@smail.iitm.ac.in,9766033482,Envisage,Coordinator,0
+Vibhu Mehrotra,ED24B072,ed24b072@smail.iitm.ac.in,9663955877,Envisage,Coordinator,0
+Karthik Rishi J,ED24B054,ed24b054@smail.iitm.ac.in,9535460987,Envisage,Coordinator,0
+Daksh Gautam,EE24B099,ee24b099@smail.iitm.ac.in,9821087218,Envisage,Coordinator,0
+Aadi Gahrotra,NA24B021,na24b021@smail.iitm.ac.in,8237889808,Envisage,Coordinator,0
+Sri Nitish,CE24B055,ce24b055@smail.iitm.ac.in,9908338899,Envisage,Coordinator,0
+Diksha Yeole,NA24B030,na24b030@smail.iitm.ac.in,8010826961,Envisage,Coordinator,0
+N. Nishanth,ME24B044,me24b044@smail.iitm.ac.in,8019302852,Envisage,Coordinator,0
+Kamalesh H,EE24B029,ee24b029@smail.iitm.ac.in,7373105555,Envisage,Coordinator,0
+Muhamed Fazl,MD24B011,md24b011@smail.iitm.ac.in,9037484325,Envisage,Coordinator,0
+K manoj kumar reddy,ME24B033,me24b033@smail.iitm.ac.in,9059691527,Envisage,Coordinator,0
+Riyan Das,NA24B064,na24b064@smail.iitm.ac.in,8100522320,Envisage,Coordinator,0
+Rudrakshi Bhadoo,NA24B016,na24b016@smail.iitm.ac.in,7827139847,Envisage,Coordinator,0
+S Sri Vijay,EE24B146,ee24b146@smail.iitm.ac.in,9849635500,Envisage,Coordinator,0
+Killi Vishnu,NA24B044,na24b044@smail.iitm.ac.in,8121068458,Envisage,Coordinator,0
+Harshal,ED24B049,ed24b049@smail.iitm.ac.in,9004202263,Envisage,Coordinator,0
+JE Karthik,EE25B063,ee25b063@smail.iitm.ac.in,9741593897,Envisage,Volunteer,0
+Puli Krishna Bhargav,CS25B071,cs25b071@smail.iitm.ac.in,7386578787,Envisage,Volunteer,0
+Venyaa Vasundhara Pandiri,CS25B093,cs25b093@smail.iitm.ac.in,6360973705,Envisage,Volunteer,0
+Abiraami.K,AM25B001,am25b001@smail.iitm.ac.in,9342410037,Envisage,Volunteer,0
+Steve Samuel Barreto,CY25B030,cy25b030@smail.iitm.ac.in,7058308499,Envisage,Volunteer,0
+Kartik Reddy Degalahal,ME25B057,me25b057@smail.iitm.ac.in,7022739003,Envisage,Volunteer,0
+Karri Satya Sai Kishan,CH25B045,ch25b045@smail.iitm.ac.in,9479082521,Envisage,Volunteer,0
+Adheesh Nakhate,CE25B006,ce25b006@smail.iitm.ac.in,9604938720,Envisage,Volunteer,0
+Saraswati Sai Pemmaraju,AM25B135,am25b135@smail.iitm.ac.in,9632654006,Envisage,Volunteer,0
+VIJAY ANAND S,ED25B062,ed25b062@smail.iitm.ac.in,7418534778,Envisage,Volunteer,0
+Dyutimaan Krit,CE25B029,ce25b029@smail.iitm.ac.in,9686030172,Envisage,Volunteer,0
+Raj Narayan Patra,AM25B126,am25b126@smail.iitm.ac.in,9432269705,Envisage,Volunteer,0
+Hansini Ramesh Vanal,CE25B034,ce25b034@smail.iitm.ac.in,8073882329,Envisage,Volunteer,0
+Manushri R,ED25B029,ed25b029@smail.iitm.ac.in,9363614289,Envisage,Volunteer,0
+Ishaan Shinde,CH25B041,ch25b041@smail.iitm.ac.in,8806571272,Envisage,Volunteer,0
+Aarush Sai Nukala,AE25B001,ae25b001@smail.iitm.ac.in,9611339543,Envisage,Volunteer,0
+Tejas Arjuna Ashok Kumar,EE25B146,ee25b146@smail.iitm.ac.in,9629374326,Envisage,Volunteer,0
+Leon Mathew,CH25B053,ch25b053@smail.iitm.ac.in,8590505710,Envisage,Volunteer,0
+Bhavishya Jain,ED25B014,ed25b014@smail.iitm.ac.in,9131241649,Envisage,Volunteer,0
+Shadanand Vairamuthu,BE25B024,be25b024@smail.iitm.ac.in,8122426591,Envisage,Volunteer,0
+Rupan Ratna Kumar,ME25B038,me25b038@smail.iitm.ac.in,8341317267,Envisage,Volunteer,0
+Kaustubh Raj,ME25B060,me25b060@smail.iitm.ac.in,7761804876,Envisage,Volunteer,0
+Kunjal Narkhede,AE25B025,ae25b025@smail.iitm.ac.in,9022477266,Envisage,Volunteer,0
+Sushil kumar,CY25B031,cy25b031@smail.iitm.ac.in,6202867225,Envisage,Volunteer,0
+Apoorva Kiran,ME25B019,me25b019@smail.iitm.ac.in,9980659566,Envisage,Volunteer,0
+H Shriya Reddy,CS25B083,cs25b083@smail.iitm.ac.in,8105631638,Envisage,Volunteer,0
+Shrishaa,DA25B046,da25b046@smail.iitm.ac.in,6369465352,Envisage,Volunteer,0
+Gotte Sathvik,AE25B019,ae25b019@smail.iitm.ac.in,8008875533,Envisage,Volunteer,0
+Ashman khopade,NA25B018,na25b018@smail.iitm.ac.in,9422906633,Envisage,Volunteer,0
+Kaveesh Diwan,MM25B025,mm25b025@smail.iitm.ac.in,7775811272,Envisage,Volunteer,0
+BHAJAN VISWAM B A,MD25B040,md25b040@smail.iitm.ac.in,7510162617,Envisage,Volunteer,0
+Parimita Paresh Karopady,ED25B039,ed25b039@smail.iitm.ac.in,7676720513,Envisage,Volunteer,0
+Anushri Mukund,PH25B002,ph25b002@smail.iitm.ac.in,9600985597,Envisage,Volunteer,0
+Hashvika Boda,NA25B029,na25b029@smail.iitm.ac.in,9535990737,Envisage,Volunteer,0
+Chikoti Parthiv,CS22B061,cs22b061@smail.iitm.ac.in,9510891214,O&IP,Core,0
+Hemant Rajhans,ED22B021,ed22b021@smail.iitm.ac.in,9960496295,O&IP,Core,0
+Saumya,EE23B115,ee23b115@smail.iitm.ac.in,6356684476,O&IP,Head,0
+Adesh Lokare,ED23B001,ed23b001@smail.iitm.ac.in,9529642491,O&IP,Head,0
+R.Pavan Krishna Mohan,AE23B027,ae23b027@smail.iitm.ac.in,9177379696,O&IP,Head,0
+Jay Adesara,ME23B002,me23b002@smail.iitm.ac.in,9664995961,O&IP,Head,0
+Devdutt Sitapara,ME23B026,me23b026@smail.iitm.ac.in,7600883396,O&IP,Head,0
+Balajisai,AE24B030,ae24b030@smail.iitm.ac.in,9884216062,O&IP,Coordinator,0
+G Chandra Prakash,AE24B009,ae24b009@smail.iitm.ac.in,7093702166,O&IP,Coordinator,0
+Indujaa Rajkumar,CH24B009,ch24b009@smail.iitm.ac.in,9003025969,O&IP,Coordinator,0
+S Sham Sundar,CE24B113,ce24b113@smail.iitm.ac.in,6374234525,O&IP,Coordinator,0
+Pranav Wankhade,EE24B154,ee24b154@smail.iitm.ac.in,9699262340,O&IP,Coordinator,0
+G.Harish,CE24B067,ce24b067@smail.iitm.ac.in,7760735904,O&IP,Coordinator,0
+chikoti parthiv,ae24b032,ae24b032@smail.iitm.ac.in,7981229742,O&IP,Coordinator,0
+Manthan Jain,NA24B048,na24b048@smail.iitm.ac.in,9309026340,O&IP,Coordinator,0
+Yug Pokal,CE24B022,ce24b022@smail.iitm.ac.in,9328216840,O&IP,Coordinator,0
+Param Shah,CE24B097,ce24b097@smail.iitm.ac.in,9820965655,O&IP,Coordinator,0
+Het Jadav,CE24B070,ce24b070@smail.iitm.ac.in,9974558900,O&IP,Coordinator,0
+K Trilok Reddy,EE24B113,ee24b113@smail.iitm.ac.in,9014415159,O&IP,Coordinator,0
+Veda pramod,MM24b055,mm24b055@smail.iitm.ac.in,9080585881,O&IP,Coordinator,0
+Neeti Kalola,EP24B010,ep24b010@smail.iitm.ac.in,9106442750,O&IP,Coordinator,0
+Dwij Donga,NA24B032,na24b032@smail.iitm.ac.in,8082270999,O&IP,Coordinator,0
+Vishwanth SN,CH24B016,ch24b016@smail.iitm.ac.in,8179916088,O&IP,Coordinator,0
+Virendra Mandavaria,EE24B153,ee24b153@smail.iitm.ac.in,6355818216,O&IP,Coordinator,0
+Himanshu,CE24B069,ce24b069@smail.iitm.ac.in,9355102566,O&IP,Coordinator,0
+Yash Mungara,NA24B055,na24b055@smail.iitm.ac.in,7359692821,O&IP,Coordinator,0
+Harshvardhan Verma,NA24B037,na24b037@smail.iitm.ac.in,9407270838,O&IP,Coordinator,0
+Zakaria,NA25B046,na25b046@smail.iitm.ac.in,9952952350,O&IP,Volunteer,0
+Hiyansh Katlana,NA25B031,na25b031@smail.iitm.ac.in,8734904860,O&IP,Volunteer,0
+Vyomini Srikrishna,CH25B106,ch25b106@smail.iitm.ac.in,8072308721,O&IP,Volunteer,0
+Settem Sreeja,CE25B097,ce25b097@smail.iitm.ac.in,8331913889,O&IP,Volunteer,0
+Pujan Karanjawala,CH25B073,ch25b073@smail.iitm.ac.in,9307821567,O&IP,Volunteer,0
+Anoop Krishnan,NA25B011,na25b011@smail.iitm.ac.in,9496037812,O&IP,Volunteer,0
+M. Lalith,NA25B040,na25b040@smail.iitm.ac.in,9347057981,O&IP,Volunteer,0
+Vrushank Vaghasiya,CH25B102,ch25b102@smail.iitm.ac.in,8780934605,O&IP,Volunteer,0
+U Varshith,CE25B112,ce25b112@smail.iitm.ac.in,9880042761,O&IP,Volunteer,0
+Kumar Kaushik,AE25B024,ae25b024@smail.iitm.ac.in,7986712393,O&IP,Volunteer,0
+Meghana Sri Sai Satuluri,CE25B055,ce25b055@smail.iitm.ac.in,7013924159,O&IP,Volunteer,0
+Kush Rabadiya,EE25B105,ee25b105@smail.iitm.ac.in,9408806188,O&IP,Volunteer,0
+Ramprasath,NA25B060,na25b060@smail.iitm.ac.in,6379547440,O&IP,Volunteer,0
+Anirudh K,AM25B003,am25b003@smail.iitm.ac.in,9566053066,O&IP,Volunteer,0
+Neel Kaila,EE25B087,ee25b087@smail.iitm.ac.in,8849202304,O&IP,Volunteer,0
+Gowtham M,CH25B055,ch25b055@smail.iitm.ac.in,6302288293,O&IP,Volunteer,0
+Siva Sankara Vara Prasad,CH25B027,ch25b027@smail.iitm.ac.in,9281422424,O&IP,Volunteer,0
+Karri Satya Sai Kishan,CH25B045,ch25b045@smail.iitm.ac.in,9479082521,O&IP,Volunteer,0
+Riyansh Trivedi,ME25B105,me25b105@smail.iitm.ac.in,7990820049,O&IP,Volunteer,0
+Mounith K B,ED25B034,ed25b034@smail.iitm.ac.in,8122386911,O&IP,Volunteer,0
+Nandish Savaliya,ME25B117,me25b117@smail.iitm.ac.in,6352877073,O&IP,Volunteer,0
+Avinash Kumar,MD25B034,md25b034@smail.iitm.ac.in,6299169407,O&IP,Volunteer,0
+Arun,ME25B024,me25b024@smail.iitm.ac.in,9518688968,O&IP,Volunteer,0
+Abhinav,CE22B055,ce22b055@smail.iitm.ac.in,9599250069,S&E,Core,0
+Pranavi,CH22B019,ch22b019@smail.iitm.ac.in,9347759882,S&E,Core,0
+Sathwik,ME23B238,me23b238@smail.iitm.ac.in,7842320365,S&E,Head,0
+Vriddhi V,CH23B049,ch23b049@smail.iitm.ac.in,9969955321,S&E,Head,0
+Shanmukh,MM23B057,mm23b057@smail.iitm.ac.in,9849920303,S&E,Head,0
+Vikram VR,CH23B068,ch23b068@smail.iitm.ac.in,8825598827,S&E,Head,0
+Pranav Bhatnagar,ED23B037,ed23b037@smail.iitm.ac.in,8179284735,S&E,Head,0
+Kaeshav,NA23B049,na23b049@smail.iitm.ac.in,9035773751,S&E,Head,0
+Kavya,CH23B061,ch23b061@smail.iitm.ac.in,9347692864,S&E,Head,0
+Srivalli,ME23B213,me23b213@smail.iitm.ac.in,8121415543,S&E,Head,0
+Bangaruvalli,CE23B095,ce23b095@smail.iitm.ac.in,7670915072,S&E,Head,0
+Hridik Gaikwad,ME24B110,me24b110@smail.iitm.ac.in,7558450871,S&E,Coordinator,0
+Chintha Tejaswini,EP24B026,ep24b026@smail.iitm.ac.in,8688956958,S&E,Coordinator,0
+Mohammed Shejin Shah Shamsudeen,ME24B040,me24b040@smail.iitm.ac.in,7907390026,S&E,Coordinator,0
+Yatharth Shah,CS24B062,cs24b062@smail.iitm.ac.in,9662833399,S&E,Coordinator,0
+Ashlina Dev Mangal C,ME24B092,me24b092@smail.iitm.ac.in,9645353365,S&E,Coordinator,0
+Tanmay Sawant,NA24B074,na24b074@smail.iitm.ac.in,8459089424,S&E,Coordinator,0
+Parth Patel,AE24B045,ae24b045@smail.iitm.ac.in,9054504473,S&E,Coordinator,0
+Naief Ryan,AE24B016,ae24b016@smail.iitm.ac.in,6304784865,S&E,Coordinator,0
+Rahul,MM24B036,mm24b036@smail.iitm.ac.in,7845789942,S&E,Coordinator,0
+Om Dhomne,CH24B017,ch24b017@smail.iitm.ac.in,8309116059,S&E,Coordinator,0
+Ananya Naik,CS24B066,cs24b066@smail.iitm.ac.in,9353226595,S&E,Coordinator,0
+Sivasubramanian,MM24B051,mm24b051@smail.iitm.ac.in,9087331475,S&E,Coordinator,0
+Hanesha,CS24B014,cs24b014@smail.iitm.ac.in,9177244806,S&E,Coordinator,0
+Satyadev,CE24B019,ce24b019@smail.iitm.ac.in,7337539841,S&E,Coordinator,0
+Jai Pranesh Jayakumar,NA23B046,na23b046@smail.iitm.ac.in,8148286822,S&E,Coordinator,0
+Pariksha H Prasad,EP24B014,ep24b014@smail.iitm.ac.in,6360630828,S&E,Coordinator,0
+Pranavanath Reddy,ED24B020,ed24b020@smail.iitm.ac.in,9346334317,S&E,Coordinator,0
+Muhamed Fazl,MD24B011,md24b011@smail.iitm.ac.in,9037484325,S&E,Coordinator,0
+Aditya Kumar,BE24B017,be24b017@smail.iitm.ac.in,9264943215,S&E,Coordinator,0
+G Sathwik,ME24B107,me24b107@smail.iitm.ac.in,6301676229,S&E,Coordinator,0
+Vaishali Rambabu,EP24B021,ep24b021@smail.iitm.ac.in,8148250935,S&E,Coordinator,0
+Avinash Babu Pothanaku,EP24B015,ep24b015@smail.iitm.ac.in,9849834048,S&E,Coordinator,0
+Vivekjit  das,CS24B060,cs24b060@smail.iitm.ac.in,9059005735,S&E,Coordinator,0
+Marichamy Krithik,EP24B011,ep24b011@smail.iitm.ac.in,9310597833,S&E,Coordinator,0
+A Sai Kiran,AM25B132,am25b132@smail.iitm.ac.in,8438172266,S&E,Volunteer,0
+Nikitha,EP25B021,ep25b021@smail.iitm.ac.in,7397396810,S&E,Volunteer,0
+Athit Krishna L,EP25B007,ep25b007@smail.iitm.ac.in,8610416920,S&E,Volunteer,0
+Shreshth Agarwal,CS25B081,cs25b081@smail.iitm.ac.in,7900128164,S&E,Volunteer,0
+P Aravind Kumar,ME25B020,me25b020@smail.iitm.ac.in,9043102699,S&E,Volunteer,0
+Naveen,CE25B062,ce25b062@smail.iitm.ac.in,8870769327,S&E,Volunteer,0
+Bhavish Sriram,MM25B019,mm25b019@smail.iitm.ac.in,8428886999,S&E,Volunteer,0
+J Leena Shree,MM25B031,mm25b031@smail.iitm.ac.in,8056615214,S&E,Volunteer,0
+U Varshith,CE25B112,ce25b112@smail.iitm.ac.in,8431934925,S&E,Volunteer,0
+Ved Koshti,CH25B105,ch25b105@smail.iitm.ac.in,7999434468,S&E,Volunteer,0
+Kesav A S,MM25B026,mm25b026@smail.iitm.ac.in,6238483645,S&E,Volunteer,0
+Ayush Anil Dhotre,CH25B021,ch25b021@smail.iitm.ac.in,8767041442,S&E,Volunteer,0
+S Govind,BS25B011,bs25b011@smail.iitm.ac.in,9176003965,S&E,Volunteer,0
+Anshal Kasliwal,ME25B059,me25b059@smail.iitm.ac.in,8788965742,S&E,Volunteer,0
+R G Tvisha Rani Lakshmi,CS25B088,cs25b088@smail.iitm.ac.in,8125970819,S&E,Volunteer,0
+Chandana Sakthi M,ME25B030,me25b030@smail.iitm.ac.in,6374704656,S&E,Volunteer,0
+Tummala Vardhan Chowdary,ME25B134,me25b134@smail.iitm.ac.in,8074920595,S&E,Volunteer,0
+Sai Ritvik,ME25B039,me25b039@smail.iitm.ac.in,9676875825,S&E,Volunteer,0
+Deepika,EE25B106,ee25b106@smail.iitm.ac.in,9030026183,S&E,Volunteer,0
+Adrish Bhakat,CH25B005,ch25b005@smail.iitm.ac.in,9242035835,S&E,Volunteer,0
+Hadhi Rahan I S,NA25B027,na25b027@smail.iitm.ac.in,9946490744,S&E,Volunteer,0
+Kanishk Kanojia,CY25B026,Cy25b026@smail.iitm.ac.in,9953301113,S&E,Volunteer,0
+Parvathy S Prem,NA25B056,na25b056@smail.iitm.ac.in,9744970360,S&E,Volunteer,0
+Shree Lakshmi Rajeev,AE25B050,ae25b050@smail.iitm.ac.in,8310291001,S&E,Volunteer,0
+Deethya Gangireddygari,CY25B035,cy25b035@smail.iitm.ac.in,6304248730,S&E,Volunteer,0
+Yash Tulshyan,CS25B095,cs25b095@smail.iitm.ac.in,7506748077,S&E,Volunteer,0
+Soumyadeep,EE25B133,ee25b133@smail.iitm.ac.in,9064533692,S&E,Volunteer,0
+Chandana Sree Vinta,EP25B042,ep25b042@smail.iitm.ac.in,7680989697,S&E,Volunteer,0
+Hemang,ME25B045,me25b045@smail.iitm.ac.in,9975992694,S&E,Volunteer,0
+Jakkana Manoj,MM25B023,mm25b023@smail.iitm.ac.in,7386398472,S&E,Volunteer,0
+Nisha Paulraj Mahendran,EP25B022,ep25b022@smail.iitm.ac.in,9150203398,S&E,Volunteer,0
+PV Dharshini,MM25B018,mm25b018@smail.iitm.ac.in,9042590184,S&E,Volunteer,0
+Keaan Jain,BE25B014,be25b014@smail.iitm.ac.in,9404422524,S&E,Volunteer,0
+Bindu,CH25B060,ch25b060@smail.iitm.ac.in,8125243358,S&E,Volunteer,0
+Devagya Goel,MD25B007,md25b007@smail.iitm.ac.in,7217525586,S&E,Volunteer,0
+Nishka Kansal,CS25B059,cs25b059@smail.iitm.ac.in,8217060658,S&E,Volunteer,0
+Ashish,BS25B006,bs25b006@smail.iitm.ac.in,8529479815,S&E,Volunteer,0
+Ayush Gupta,AM25B104,am25b104@smail.iitm.ac.in,9022156854,S&E,Volunteer,0
+Muthunilavan,NA25B059,na25b051@smail.iitm.ac.in,9487615891,S&E,Volunteer,0
+Anshita Hegde,AE22B102,ae22b102@smail.iitm.ac.in,636403237,Spons &PR,Core,0
+Gayathri VT,ME22B126,me22b126@smail.iitm.ac.in,8547272363,Spons &PR,Core,0
+Anish Veerakumar ,ME23B156 ,me23b156@smail.iitm.ac.in,9742252075,Spons &PR,Head,0
+Deva Shankar,MM23B041,mm23b041@smail.iitm.ac.in,8089062463,Spons &PR,Head,0
+Gopalkrishna Ramanujam,EE23B029,ee23b029@smail.iitm.ac.in,9372362936,Spons &PR,Head,0
+Shreyas Kini,CH23B065,Ch23b065@smail.iitm.ac.in,9880285167,Spons &PR,Head,0
+Aryamann Kothari ,MM23B077,mm23b077@smail.iitm.ac.in,9920151552,Spons &PR,Head,0
+Prem Nihar Reddy ,CE23B059,ce23b059@smail.iitm.ac.in,6302667004,Spons &PR,Head,0
+Divyasupreta B B,CH23B080,ch23b080@smail.iitm.ac.in,6383097822,Spons &PR,Head,0
+Param Ghodke,NA23B013,na23b013@smail.iitm.ac.in,6369079753,Spons &PR,Head,0
+Praveen Kumar S,ED23B038,ed23b038@smail.iitm.ac.in,9108460960,Spons &PR,Head,0
+Vedika Warrier,CH23B034,ch23b034@smail.iitm.ac.in,7045214544,Spons &PR,Head,0
+Nirzara Mahale,BE23B009,be23b009@smail.iitm.ac.in,9136089172,Spons &PR,Head,0
+Swayam Prayas Nanda ,MD23B027 ,md23b027@smail.iitm.ac.in,7205603451,Spons &PR,Head,0
+Sharayu Funde ,CH23B111 ,ch23b111@smail.iitm.ac.in,9119523111,Spons &PR,Head,0
+Akshat Dev,ME24B003,me24b003@smail.iitm.ac.in,9990085581,Spons &PR,Coordinator,0
+Krishanthh Mohan,DA24B044,da24b044@smail.iitm.ac.in,9500472555,Spons &PR,Coordinator,0
+Hemal M,EP24B029,ep24b029@smail.iitm.ac.in,6364104447,Spons &PR,Coordinator,0
+Mohnish,EE24B041,ee24b041@smail.iitm.ac.in,9444715541,Spons &PR,Coordinator,0
+Dev Upadhyaya,EE24B015,ee24b015@smail.iitm.ac.in,9483853000,Spons &PR,Coordinator,0
+M Monica,EE24B128,ee24b128@smail.iitm.ac.in,8088836326,Spons &PR,Coordinator,0
+Palak Lakhotiya,CH24B079,ch24b079@smail.iitm.ac.in,8421059579,Spons &PR,Coordinator,0
+Nandini Jain,CS24B035,cs24b035@smail.iitm.ac.in,8700439328,Spons &PR,Coordinator,0
+Sanchi Dawane,AE24B033,ae24b033@smail.iitm.ac.in,7821980323,Spons &PR,Coordinator,0
+Arnav Dev,CE24B005,ce24b005@smail.iitm.ac.in,8523859641,Spons &PR,Coordinator,0
+Anvay Jain,MM24B023,mm24b023@smail.iitm.ac.in,8431593010,Spons &PR,Coordinator,0
+Somanth Pai,CS24B051,cs24b051@smail.iitm.ac.in,7506182280,Spons &PR,Coordinator,0
+Akshay Deepak,BE24B002,be24b002@smail.iitm.ac.in,7736803327,Spons &PR,Coordinator,0
+Umesh n ayachutala,EP24B020,ep24b020@smail.iitm.ac.in,6380127142,Spons &PR,Coordinator,0
+Nisha Sathish,EE24B130,ee24b130@smail.iitm.ac.in,9986469659,Spons &PR,Coordinator,0
+Divya Srinivas,CH24B054,ch24b054@smail.iitm.ac.in,9663233075,Spons &PR,Coordinator,0
+Smiti Achliya,MM24B053,mm24b053@smail.iitm.ac.in,9535619530,Spons &PR,Coordinator,0
+Vinya Ahuja,CH24B113,ch24b113@smail.iitm.ac.in,7404939049,Spons &PR,Coordinator,0
+Nambi,AM25B124,am25b124@smail.iitm.ac.in,7305865585,Spons &PR,Volunteer,0
+Anuva,AM25B103,am25b103@smail.iitm.ac.in,8904812376,Spons &PR,Volunteer,0
+Saniya,AM25B119,am25b119@smail.iitm.ac.in,9686094788,Spons &PR,Volunteer,0
+Mihika,AM25B121,am25b121@smail.iitm.ac.in,7032750172,Spons &PR,Volunteer,0
+Ainoor,AM25B122,am25b122@smail.iitm.ac.in,9906430331,Spons &PR,Volunteer,0
+Thanmayee,AM25B137,am25b137@smail.iitm.ac.in,8073570191,Spons &PR,Volunteer,0
+Shantanu,BE25B025,be25b025@smail.iitm.ac.in,7067368815,Spons &PR,Volunteer,0
+Nitya,CE25B065,ce25b065@smail.iitm.ac.in,8320689067,Spons &PR,Volunteer,0
+Toshita,CE25B110,ce25b110@smail.iitm.ac.in,7889753245,Spons &PR,Volunteer,0
+Madhurima,CH25B029,ch25b029@smail.iitm.ac.in,9951937722,Spons &PR,Volunteer,0
+Himanshu Rathi,CH25B040,ch25b040@smail.iitm.ac.in,8999298458,Spons &PR,Volunteer,0
+Sanjay,CH25B081,ch25b081@smail.iitm.ac.in,9972687097,Spons &PR,Volunteer,0
+Sunidhi,CH25B095,ch25b095@smail.iitm.ac.in,7389078878,Spons &PR,Volunteer,0
+Varnita,DA25B003,da25b003@smail.iitm.ac.in,9848023276,Spons &PR,Volunteer,0
+Arun,EE25B016,ee25b016@smail.iitm.ac.in,9686695630,Spons &PR,Volunteer,0
+Divyansh,EE25B045,ee25b045@smail.iitm.ac.in,8951121741,Spons &PR,Volunteer,0
+Nikhil,EE25B092,ee25b092@smail.iitm.ac.in,9148024343,Spons &PR,Volunteer,0
+Ritvik,EE25B114,ee25b114@smail.iitm.ac.in,9902811427,Spons &PR,Volunteer,0
+Rohan,EE25B115,ee25b115@smail.iitm.ac.in,6361492771,Spons &PR,Volunteer,0
+Tanisha,EE25B144,ee25b144@smail.iitm.ac.in,8431760597,Spons &PR,Volunteer,0
+Akshara Senthil,EP25B005,ep25b005@smail.iitm.ac.in,8667063790,Spons &PR,Volunteer,0
+Kailash,EP25B016,ep25b016@smail.iitm.ac.in,9790908101,Spons &PR,Volunteer,0
+Shlok Sanju,MD25B022,md25b022@smail.iitm.ac.in,7045171034,Spons &PR,Volunteer,0
+Tisya,MD25B031,md25b031@smail.iitm.ac.in,9315860712,Spons &PR,Volunteer,0
+Aadya,ME25B003,me25b003@smail.iitm.ac.in,9892779998,Spons &PR,Volunteer,0
+Anushri,ME25B018,me25b018@smail.iitm.ac.in,8197284040,Spons &PR,Volunteer,0
+Judah,ME25B051,me25b051@smail.iitm.ac.in,7022601556,Spons &PR,Volunteer,0
+Aryan Banker,MM25B008,mm25b008@smail.iitm.ac.in,8451902303,Spons &PR,Volunteer,0
+Aryan,MM25B009,mm25b009@smail.iitm.ac.in,9552161555,Spons &PR,Volunteer,0
+Vishnu Joshi,MM25B052,mm25b052@smail.iitm.ac.in,9742058670,Spons &PR,Volunteer,0
+Jyothiraditya,EE22B135,ee22b135@smail.iitm.ac.in,8977044719,WebOps,Core,0
+Bhagya Sree,CE23B019,ce23b019@smail.iitm.ac.in,8143518200,WebOps,Head,0
+Shingini Lahari,CE23B040,ce23b040@smail.iitm.ac.in,9749872491,WebOps,Head,0
+Balaji,CE23B087,ce23b087@smail.iitm.ac.in,8143476736,WebOps,Head,0
+Smit Dhameliya,AE23B107,ae23b107@smail.iitm.ac.in,9328931051,WebOps,Head,0
+Aditya Holla,ED23B003,ed23b003@smail.iitm.ac.in,8123209098,WebOps,Head,0
+Durgesh,CE23B073,ce23b073@smail.iitm.ac.in,9182161648,WebOps,Head,0
+Sucharukrishnu R S,CE23B025,ce23b025@smail.iitm.ac.in,9188045568,WebOps,Head,0
+Shashwat Kedia,BE23B022,be23b022@smail.iitm.ac.in,9331072210,WebOps,Head,0
+Sameer kumar,CE24B105,ce24b105@smail.iitm.ac.in,9672176682,WebOps,Coordinator,0
+S.Vyshnavi,CE24B118,ce24b118@smail.iitm.ac.in,7981228929,WebOps,Coordinator,0
+Vinay,AE24B037,ae24b037@smail.iitm.ac.in,7977056157,WebOps,Coordinator,0
+Bikram,EE24B010,ee24b010@smail.iitm.ac.in,8159069595,WebOps,Coordinator,0
+Sai Ashish Mishra,CE24B103,ce24b103@smail.iitm.ac.in,6394966626,WebOps,Coordinator,0
+Rakshna,MM24B042,mm24b042@smail.iitm.ac.in,7022906676,WebOps,Coordinator,0
+Venkata Bharghavi D,CH24B007,CH24B007@smail.iitm.ac.in,9347720734,WebOps,Coordinator,0
+Sahaj Mithra,ME24B140,me24b140@smail.iitm.ac.in,9908147884,WebOps,Coordinator,0
+Sanchit Lodha,CE24B107,ce24b107@smail.iitm.ac.in,9967568270,WebOps,Coordinator,0
+Daksh Nathani,CH24B004,CH24B004@smail.iitm.ac.in,8903763152,WebOps,Coordinator,0
+S Sharan Keshav,EP24B038,ep24b038@smail.iitm.ac.in,7200898766,WebOps,Coordinator,0
+Pranathi,ED24B015,Ed24b015@smail.iitm.ac.in,9592894446,WebOps,Coordinator,0
+Dipayan Dasgupta,CE24B059,ce24b059@smail.iitm.ac.in,8928315649,WebOps,Coordinator,0
+R Dhaksesh,CH24B006,ch24b006@smail.iitm.ac.in,9965446133,WebOps,Coordinator,0
+VP Avinaash,EE24B007,ee24b007@smail.iitm.ac.in,7200613699,WebOps,Coordinator,0
+Parth,NA24B061,na24b061@smail.iitm.ac.in,9915536547,WebOps,Coordinator,0
+Gauri,ME24B103,me24b103@smail.iitm.ac.in,7736520584,WebOps,Coordinator,0
+Ritish,CS24B042,cs24b042@smail.iitm.ac.in,7995633215,WebOps,Coordinator,0
+Pratyush Routray,EP25B027,ep25b027@smail.iitm.ac.in,8604320133,WebOps,Volunteer,0
+Akshara Senthil,EP25B005,ep25b005@smail.iitm.ac.in,8667063790,WebOps,Volunteer,0
+Chaitanya Raja Peram,ME25M131,me25m131@smail.iitm.ac.in,8074861501,WebOps,Volunteer,0
+Harish Murugaperumal,CH25B038,ch25b038@smail.iitm.ac.in,7305978155,WebOps,Volunteer,0
+Svarali Vikas Chaudhari,ME25B128,me25b128@smail.iitm.ac.in,8999357378,WebOps,Volunteer,0
+Siddharth Ramasamy A,EP25B035,ep25b035@smail.iitm.ac.in,9344495172,WebOps,Volunteer,0
+Magunta Poorvika,MD25B013,md25b013@smail.iitm.ac.in,,WebOps,Volunteer,0
+Bharathi Sankar R,MD24B006,md24b006@smail.iitm.ac.in,,WebOps,Volunteer,0
+Naveen Kumar Chellamuthu,CE25B062,ce25b062@smail.iitm.ac.in,8870769327,WebOps,Volunteer,0
+Anoop Chitneni,CE25B016,ce25b016@smail.iitm.ac.in,8431660846,WebOps,Volunteer,0
+Rajeev Chrish,CE25B024,ce25b024@smail.iitm.ac.in,,WebOps,Volunteer,0
+Ajay,EP25B004,ep25b004@smail.iitm.ac.in,7358772360,WebOps,Volunteer,0
+Shloka Tomar,EE25B124,ee25b124@smail.iitm.ac.in,9845344599,WebOps,Volunteer,0
+Pradish Gandhi S,DA25B031,da25b031@smail.iitm.ac.in,9940651859,WebOps,Volunteer,0
+Dhruv Keny,ME25B037,me25b037@smail.iitm.ac.in,7304903504,WebOps,Volunteer,0
+Debaditya Majumder,ME25B035,me25b035@smail.iitm.ac.in,6290557565,WebOps,Volunteer,0
+Vendor01,SH26V001,chinthavishnuvardhan4@gmail.com,,Vendor,Vendor,0
+Sriram V,AD26S001,vsriram@iitm.ac.in ,9445556802,Finance,Volunteer,0
+Y.V. S. S. Sanyasiraju,AD26S002,sryedida@iitm.ac.in ,9444603225,Finance,Volunteer,0
+Vijayakumar R,AD26S003,vijay2028@iitm.ac.in,8745028640,Finance,Volunteer,0
+Shaik Faruque Ali,AD26S004,sfali@iitm.ac.in,9940473031,Finance,Volunteer,0
+Ramkumar Penchalaiah,AD26S005,ramkumar@iitm.ac.in,9840274487,Finance,Volunteer,0
+Sathyan Subbiah,AD26S006,sathyans@iitm.ac.in,9444969543,Finance,Volunteer,0
+Parasuraman Swaminathan,AD26S007,swamnthn@iitm.ac.in,9176769465,Finance,Volunteer,0
+Nilanjan Saha ,AD26S008,nilanjan@iitm.ac.in,9962595763,Finance,Volunteer,0
+Dillip K Satapathy,AD26S009,dks@iitm.ac.in,9498035838,Finance,Volunteer,0
+Balaganesan G,AD26S010,gbganesh@iitm.ac.in ,9790790365,Finance,Volunteer,0
+Ramesh Gardas,AD26S011,gardas@iitm.ac.in,9884996125,Finance,Volunteer,0
+P Murugavel,AD26S012,muruga@iitm.ac.in,9962556897,Finance,Volunteer,0
+Hariharan K,AD26S013,hariharan@iitm.ac.in,9953428997,Finance,Volunteer,0
+Ratna Kumar Annabattula,AD26S014,ratna@iitm.ac.in,9566027710,Finance,Volunteer,0
+Richa Agrawal,AD26S015,richa@iitm.ac.in,9176070809,Finance,Volunteer,0
+Manish Anand,AD26S016,manand@iitm.ac.in,9005093369,Finance,Volunteer,0
+Sushanta Kumar Panigrahi,AD26S017,skpanigrahi@iitm.ac.in,9789872320,Finance,Volunteer,0
+Balaji Narasimhan,AD26S018,nbalaji@iitm.ac.in,9444008110,Finance,Volunteer,0
+Prof. R K Amit,AD26S019,rkamit@zmail.iitm.ac.in;,9444008063,Finance,Volunteer,0
+Parag Ravindran,AD26S020,paragr@iitm.ac.in ,9444981765,Finance,Volunteer,0
+K. Rizwan Ali,AD26S021,rizwank@iitm.ac.in,9444008134,Finance,Volunteer,0
+Ravichandran K,AD26S022,ravi66@iitm.ac.in ,9444008133,Finance,Volunteer,0
+Seenivasan V,AD26S023,vsrini@iitm.ac.in,9444008121,Finance,Volunteer,0
+Prakash S,AD26S024,cso@iitm.ac.in,9444008106,Finance,Volunteer,0
+Rebecca Punithavalli B,AD26S025,cmo@iitm.ac.in,9444396158,Finance,Volunteer,0
+Yaswanth Kumar A,AD26S026,mm22b012@smail.iitm.ac.in,6383806260,Finance,Volunteer,0
+Tarun Kumar,AD26S027,hs21h048@smail.iitm.ac.in,7404209228,Finance,Volunteer,0
+Siddharth Chauhan,AD26S028,ch21b103@smail.iitm.ac.in,9518241509,Finance,Volunteer,0
+Pabitra Kumar Sahu,AD26S029,me21d062@smail.iitm.ac.in,7381693639,Finance,Volunteer,0
+Kandregula Rohit,AD26S030,mm22b034@smail.iitm.ac.in,9381466281,Finance,Volunteer,0
+Mith R Jain,AD26S031,cs22b097@smail.iitm.ac.in,8667674354,Finance,Volunteer,0
+Prabhajana D,AD26S032,hs22h065@smail.iitm.ac.in,6369132997,Finance,Volunteer,0
+Arjun,AD26S033,be22b020@smail.iitm.ac.in,8098889087,Finance,Volunteer,0
+Rathnam Sai Sankalp,AD26S034,ch22b090@smail.iitm.ac.in,9652542437,Finance,Volunteer,0
+Anoushka Sanjiv Rabha,AD26S035,hs21h010@smail.iitm.ac.in,6901168290,Finance,Volunteer,0
+Ravisankar Kottada,AD26S036,ravi.sankar@iitm.ac.in,9444685849,Finance,Volunteer,0
+Karuna ,AD26S037,karunam77@gmail.com,9840518840,Finance,Volunteer,0
+Murugaiyan,AD26S038,murugaiyan@smail.iitm.ac.in,,Finance,Volunteer,0
