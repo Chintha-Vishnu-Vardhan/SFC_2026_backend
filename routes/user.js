@@ -93,38 +93,59 @@ router.get('/by-role-in-my-department', [authMiddleware, isCore, apiLimiter], as
 // ✅ RATE LIMITED: 100 requests per 15 minutes
 // Returns all Cores excluding Finance/WebOps Core
 // ============================================
+// ============================================
+// GET /api/user/all-cores
+// DEBUG VERSION
+// ============================================
 router.get('/all-cores', [authMiddleware, isCore, apiLimiter], async (req, res) => {
   try {
+    console.log("🔍 [DEBUG] /all-cores hit. Checking user...");
+    
+    // 1. Check if req.user exists (Middleware check)
+    if (!req.user || !req.user.id) {
+        console.error("❌ [DEBUG] No req.user.id found. Auth failed?");
+        return res.status(401).json({ message: 'Authentication failed: No User ID' });
+    }
+
+    console.log(`👤 [DEBUG] Requesting User ID: ${req.user.id}`);
+
+    // 2. Check if the user exists in DB
     const requestingUser = await User.findByPk(req.user.id, {
-      attributes: ['id']
+      attributes: ['id', 'department', 'role']
     });
 
     if (!requestingUser) {
-      return res.status(400).json({ message: 'User not found.' });
+      console.error("❌ [DEBUG] User found in token but NOT in DB.");
+      return res.status(404).json({ message: 'User not found in database.' });
     }
 
-    // Get all Cores except Finance Core and WebOps Core
+    console.log(`✅ [DEBUG] User verified. Dept: ${requestingUser.department}, Role: ${requestingUser.role}`);
+
+    // 3. Execute the Query
+    console.log("⏳ [DEBUG] Executing findAll query...");
+    
     const cores = await User.findAll({
       where: {
         role: 'Core',
-        id: { [Op.ne]: requestingUser.id }, // Exclude requesting user
-        [Op.and]: [
-          {
-            [Op.or]: [
-              { department: { [Op.ne]: 'Finance' } },
-              { department: { [Op.ne]: 'WebOps' } }
-            ]
-          }
-        ]
+        id: { [Op.ne]: requestingUser.id }, // Exclude self
+        department: { 
+            [Op.notIn]: ['Finance', 'WebOps'] // Exclude these departments
+        }
       },
       attributes: ['name', 'userId', 'id', 'department'],
       order: [['department', 'ASC'], ['name', 'ASC']]
     });
     
+    console.log(`🚀 [DEBUG] Query success! Found ${cores.length} cores.`);
     res.json(cores);
+
   } catch (error) {
-    console.error("Error fetching all cores:", error);
-    res.status(500).send('Server Error');
+    // THIS IS THE IMPORTANT PART
+    console.error("🔥 [CRITICAL ERROR] in /all-cores route:", error); 
+    console.error(error.stack); // Prints the full trace
+    
+    // Send the specific error message to frontend so you can see it in the alert
+    res.status(500).json({ message: `Server Error: ${error.message}` });
   }
 });
 
