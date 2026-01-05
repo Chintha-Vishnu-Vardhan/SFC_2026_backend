@@ -647,4 +647,125 @@ router.post('/admin-reset-balances', [authMiddleware, isFinanceCore, transaction
   }
 });
 
+// ============================================
+// POST /api/wallet/send-bulk-csv
+// Only for Finance Core
+// ============================================
+router.post('/send-bulk-csv', [authMiddleware, isFinanceCore, transactionLimiter], async (req, res) => {
+  try {
+    const { recipients, sPin } = req.body;
+    // recipients format: [{ userId: 'USER1', amount: 100 }, ...]
+
+    if (!recipients || !Array.isArray(recipients) || recipients.length === 0) {
+      return res.status(400).json({ message: 'Invalid or empty recipients list.' });
+    }
+
+    if (!sPin) {
+      return res.status(400).json({ message: 'S-Pin is required.' });
+    }
+
+    // Verify S-Pin
+    try {
+      await verifySPin(req.user.id, sPin);
+    } catch (pinError) {
+      return res.status(401).json({ message: pinError.message });
+    }
+
+    const result = await sequelize.transaction(async (t) => {
+      const sender = await User.findByPk(req.user.id, { transaction: t });
+      
+      // Calculate total required amount
+      const totalAmountToSend = recipients.reduce((acc, r) => acc + Number(r.amount), 0);
+
+      if (!sender || sender.balance < totalAmountToSend) {
+        throw new Error(`Insufficient balance. You need ₹${totalAmountToSend.toFixed(2)} but have ₹${sender.balance.toFixed(2)}.`);
+      }
+
+      // Fetch all target users in one query
+      const receiverUserIds = recipients.map(r => r.userId.toUpperCase().trim());
+      const receivers = await User.findAll({
+        where: { userId: { [Op.in]: receiverUserIds } },
+        transaction: t
+      });
+
+      // Map for quick lookup
+      const receiverMap = new Map();
+      receivers.forEach(r => receiverMap.set(r.userId, r));
+
+      // Check for missing users
+      const foundIds = new Set(receivers.map(r => r.userId));
+      const missingIds = receiverUserIds.filter(id => !foundIds.has(id));
+
+      if (missingIds.length > 0) {
+        throw new Error(`The following User IDs were not found: ${missingIds.join(', ')}`);
+      }
+
+      const transactionsToCreate = [];
+      const io = req.app.get('io');
+      let successCount = 0;
+
+      for (const recipientData of recipients) {
+        const targetUserId = recipientData.userId.toUpperCase().trim();
+        const amount = Number(recipientData.amount);
+        const receiver = receiverMap.get(targetUserId);
+
+        if (amount <= 0) continue;
+
+        // Update Balances in memory
+        sender.balance -= amount;
+        receiver.balance += amount;
+
+        // Save Receiver
+        await receiver.save({ transaction: t });
+
+        // Prepare Transaction Record
+        transactionsToCreate.push({
+          senderId: sender.id,
+          receiverId: receiver.id,
+          senderName: sender.name,
+          receiverName: receiver.name,
+          senderUserId: sender.userId,
+          receiverUserId: receiver.userId,
+          amount: amount,
+          type: 'TRANSFER' 
+        });
+        
+        successCount++;
+      }
+
+      // Save Sender
+      await sender.save({ transaction: t });
+
+      // Bulk Insert Transactions
+      const createdTransactions = await Transaction.bulkCreate(transactionsToCreate, { transaction: t });
+
+      // Emit Socket Events for real-time updates
+      createdTransactions.forEach((newTxn) => {
+         if (io) {
+             io.to(newTxn.receiverUserId).emit("transaction_received", {
+                 id: newTxn.id,
+                 amount: newTxn.amount,
+                 senderName: sender.name,
+                 createdAt: new Date(),
+                 type: 'credit'
+             });
+         }
+      });
+
+      return {
+        message: 'Bulk transfer successful!',
+        totalSent: totalAmountToSend,
+        userCount: successCount,
+        newBalance: sender.balance
+      };
+    });
+
+    res.json(result);
+
+  } catch (error) {
+    console.error('Bulk CSV error:', error);
+    res.status(500).json({ message: error.message || 'Server error during bulk transfer.' });
+  }
+});
+
 module.exports = router;
